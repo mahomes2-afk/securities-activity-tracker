@@ -1,0 +1,88 @@
+{
+  "linkareer_search": {
+    "status": 200,
+    "final_url": "https://linkareer.com/search?keyword=%EC%A6%9D%EA%B6%8C",
+    "bytes": 125831
+  },
+  "linkareer_list_activity": {
+    "status": 200,
+    "final_url": "https://linkareer.com/list/activity",
+    "bytes": 218111
+  },
+  "linkareer_list_recruit": {
+    "status": 200,
+    "final_url": "https://linkareer.com/list/recruit",
+    "bytes": 227502
+  },
+  "linkareer_list_club": {
+    "status": 200,
+    "final_url": "https://linkareer.com/list/club",
+    "bytes": 154321
+  },
+  "linkareer_detail": {
+    "status": 200,
+    "final_url": "https://linkareer.com/activity/357802",
+    "bytes": 183451
+  },
+  "campuspick_club": {
+    "status": 200,
+    "final_url": "https://www.campuspick.com/club",
+    "bytes": 18275
+  },
+  "campuspick_activity": {
+    "status": 200,
+    "final_url": "https://www.campuspick.com/activity",
+    "bytes": 18338
+  },
+  "catch_search": {
+    "status": 403,
+    "final_url": "https://www.catch.co.kr/Search/SearchList?Keyword=%EC%A6%9D%EA%B6%8C",
+    "bytes": 14220
+  },
+  "catch_recruit": {
+    "status": 403,
+    "final_url": "https://www.catch.co.kr/NCS/RecruitSearch",
+    "bytes": 14095
+  },
+  "nh": {
+    "status": 200,
+    "final_url": "https://nhqv.recruiter.co.kr/career/home",
+    "bytes": 21863
+  },
+  "kb": {
+    "status": 200,
+    "final_url": "https://kbsec.recruiter.co.kr/career/home",
+    "bytes": 24213
+  },
+  "shinhan": {
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'shinhansec.recruiter.co.kr\\', port=443): Max retries exceeded with url: /career/home (Caused by NameResolutionError(\"HTTPSConnection(host=\\'shinhansec.recruiter.co.kr\\', port=443): Failed to resolve \\'shinhansec.recruiter.co.kr\\' ([Errno -2] Name or service not known)\"))'))"
+  },
+  "meritz": {
+    "status": 500,
+    "final_url": "https://meritz.recruiter.co.kr/career/home",
+    "bytes": 8640
+  },
+  "kiwoom": {
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'kiwoom.recruiter.co.kr\\', port=443): Max retries exceeded with url: /career/home (Caused by NameResolutionError(\"HTTPSConnection(host=\\'kiwoom.recruiter.co.kr\\', port=443): Failed to resolve \\'kiwoom.recruiter.co.kr\\' ([Errno -2] Name or service not known)\"))'))"
+  },
+  "truefriend": {
+    "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "mirae": {
+    "status": 200,
+    "final_url": "https://career.miraeasset.com/",
+    "bytes": 666211
+  },
+  "samsung": {
+    "status": 410,
+    "final_url": "https://www.samsungpop.com/",
+    "bytes": 1300
+  },
+  "hana": {
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'hanaw.recruiter.co.kr\\', port=443): Max retries exceeded with url: /career/home (Caused by NameResolutionError(\"HTTPSConnection(host=\\'hanaw.recruiter.co.kr\\', port=443): Failed to resolve \\'hanaw.recruiter.co.kr\\' ([Errno -2] Name or service not known)\"))'))"
+  },
+  "linkareer_graphql": {
+    "status": 400,
+    "bytes": 339
+  }
+}

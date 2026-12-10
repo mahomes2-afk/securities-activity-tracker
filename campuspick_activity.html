@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <script src="https://www.googletagmanager.com/gtag/js?id=G-GHX2SCRQS8" async></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() {
+  dataLayer.push(arguments);
+}
+gtag('js', new Date());
+gtag('config', 'G-GHX2SCRQS8', {send_page_view: false});
+</script><script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','833100809845275');
+fbq('track','PageView');
+</script><script>
+window.Campuspick = {
+  goBack: function (refresh) {
+    if (typeof window.CampuspickWebview !== 'undefined') {
+      window.CampuspickWebview.close(refresh);
+    } else {
+      history.go(-1);
+    }
+  },
+  goLink: function (url, isExportable) {
+    var isInternalLink = (url[0] === '/');
+    if (isInternalLink) {
+      url = location.origin + url;
+    }
+    if (isExportable === undefined) {
+      isExportable = !isInternalLink;
+    }
+    if (typeof window.CampuspickWebview !== 'undefined') {
+      window.CampuspickWebview.open(url, isExportable);
+    } else {
+      if (isExportable) {
+        window.open(url, '_blank');
+      } else {
+        location.href = url;
+      }
+    }
+  },
+  isApp: function () {
+    return typeof window.CampuspickWebview !== 'undefined';
+  },
+  openChat(params) {
+    var paramsJson = JSON.stringify(params);
+    if (typeof window.CampuspickWebview !== 'undefined' && window.CampuspickWebview.openChat) {
+      window.CampuspickWebview.openChat(paramsJson);
+    } else {
+      window.location.href = 'CampuspickWebview://openChat?params=' + encodeURIComponent(paramsJson);
+    }
+  },
+  openToApp(data) {
+    if (
+      window.webkit !== undefined &&
+      window.webkit.messageHandlers !== undefined &&
+      window.webkit.messageHandlers.campuspickHomeWebInterface !== undefined
+    ) { // iOS
+      window.webkit.messageHandlers.campuspickHomeWebInterface.postMessage({
+        action: 'openToApp',
+        ...data
+      });
+    } else if (window.CampuspickHomeWebInterface) { // Android
+      window.CampuspickHomeWebInterface.openToApp(JSON.stringify(data));
+    }
+  }
+};
+</script>
+    <meta charset="utf-8">
+    <meta name="referrer" content="origin">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="google-site-verification" content="l_bpc8htkSqBgQBQBV-2Wn01hauHyFyxO9-sUML1bac">
+    <meta name="google-site-verification" content="J7SDet0ynsnbUd8dAMg2sA-xEPw1YmWCgvR5cn_Ibq8" />
+    <meta name="naver-site-verification" content="c24ea6d1a8799a59c80f6a53f837954d5b253d7a">
+    <meta name="theme-color" content="#1dcdff">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="에브리커리어(캠퍼스픽)">
+    <meta property="og:url" content="https://www.campuspick.com/activity">
+    <link rel="canonical" href="https://www.campuspick.com/activity">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <title>대학생 대외활동 | 에브리커리어</title><meta data-vue-meta="ssr" property="og:title" content="대학생 대외활동 | 에브리커리어"><meta data-vue-meta="ssr" name="description" content="대외활동 찾는 대학생 필수 사이트. 서포터즈·봉사단·기자단·해외탐방·멘토링 모집 공고를 실시간으로 확인하고 관심 활동에 함께할 팀원까지 모집하세요."><meta data-vue-meta="ssr" property="og:description" content="대외활동 찾는 대학생 필수 사이트. 서포터즈·봉사단·기자단·해외탐방·멘토링 모집 공고를 실시간으로 확인하고 관심 활동에 함께할 팀원까지 모집하세요."><meta data-vue-meta="ssr" name="keywords" content="대외활동, 대학생 대외활동, 서포터즈, 봉사활동, 해외탐방, 기자단, 멘토링, 대외활동 사이트"><meta data-vue-meta="ssr" property="og:image" content="https://www.campuspick.com/images/og_image.png"><meta data-vue-meta="ssr" property="og:image:width" content="1200"><meta data-vue-meta="ssr" property="og:image:height" content="630"><link data-vue-meta="ssr" rel="preload" href="/css/4082d93925fd1a30ec34.css" as="style"><link data-vue-meta="ssr" rel="preload" href="/js/982070619066e6062b0d.js" as="script"><link data-vue-meta="ssr" rel="preload" href="/css/f92fdde3cad5bda028b3.css" as="style"><link data-vue-meta="ssr" rel="preload" href="/js/9555b54cd082eaa661eb.js" as="script"><link data-vue-meta="ssr" rel="stylesheet" href="/css/3a97c58a8ac168d0aee2.css"><script data-vue-meta="ssr" src="/js/763f048408ad87de04a2.js" defer></script><script data-vue-meta="ssr" src="/js/2444fae45081e700d0fe.js" defer></script><script data-vue-meta="ssr" src="/js/bbd54252a042fc4e40d2.js" defer></script><script data-vue-meta="ssr" src="/js/de709742812000f7b116.js" defer></script><script data-vue-meta="ssr" src="/js/19180cece4fdc75d8852.js" defer></script><script data-vue-meta="ssr" src="/js/d9fac79e618a275c7f7f.js" defer></script><script data-vue-meta="ssr" src="/js/36b0b051fd8d5c2745e0.js" defer></script><script data-vue-meta="ssr" src="/js/238d13ee172a18617cd5.js" defer></script><script data-vue-meta="ssr" src="/js/6b2125a0a49ed92378ea.js" defer></script>
+  </head>
+  <body>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"대외활동","item":"https://www.campuspick.com/activity"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"대외활동 모집 공고","itemListElement":[{"@type":"ListItem","position":1,"url":"https://www.campuspick.com/activity/view?id=37342","name":"[꼬박꼬밥] 꼬밥 서포터즈 모집","image":"https://cf-tabs-image.campuspick.com/activity/1796866017471508_thumb.jpg"},{"@type":"ListItem","position":2,"url":"https://www.campuspick.com/activity/view?id=37341","name":"[어센트] 에이블런 2026 채용설명회 (참석 시 서류 전형 면제)","image":"https://cf-tabs-image.campuspick.com/activity/179682565531440_thumb.jpg"},{"@type":"ListItem","position":3,"url":"https://www.campuspick.com/activity/view?id=37340","name":"STARION NEXT 7 창립 앰버서더 1기 모집","image":"https://cf-tabs-image.campuspick.com/activity/1796820252557249_thumb.jpg"},{"@type":"ListItem","position":4,"url":"https://www.campuspick.com/activity/view?id=37337","name":"[링글 프랩] 겨울방학 서포터즈 모집 | AI 마케팅 실무 + 모의고사 8회 무료","image":"https://cf-tabs-image.campuspick.com/activity/1796802936642112_thumb.jpg"},{"@type":"ListItem","position":5,"url":"https://www.campuspick.com/activity/view?id=37335","name":"[YBM] 토익 SNS 체험단 YBM 프렌즈 5기 모집","image":"https://cf-tabs-image.campuspick.com/activity/1796799378266439_thumb.jpg"},{"@type":"ListItem","position":6,"url":"https://www.campuspick.com/activity/view?id=37333","name":"사랑의 열매 공모사업 '마음한켠' 또토링 멘토 모집","image":"https://cf-tabs-image.campuspick.com/activity/1796794402364744_thumb.jpg"},{"@type":"ListItem","position":7,"url":"https://www.campuspick.com/activity/view?id=37331","name":"[도봉동청소년문화의집] 2026년 도봉구 디지털홍보단 참가자 모집","image":"https://cf-tabs-image.campuspick.com/activity/1796792306360703_thumb.jpg"},{"@type":"ListItem","position":8,"url":"https://www.campuspick.com/activity/view?id=37330","name":"시그널헌터 대학생 앰버서더 1기 크루 모집","image":"https://cf-tabs-image.campuspick.com/activity/1796790239766941_thumb.jpg"},{"@type":"ListItem","position":9,"url":"https://www.campuspick.com/activity/view?id=37329","name":"2027 인스파이어 미래 장학금 지원사업 대학생 멘토단 모집 안내","image":"https://cf-tabs-image.campuspick.com/activity/179678245691354_thumb.jpg"},{"@type":"ListItem","position":10,"url":"https://www.campuspick.com/activity/view?id=37327","name":"서울YMCA 대학생 자원지도자 15기 모집","image":"https://cf-tabs-image.campuspick.com/activity/1796866186305667_thumb.jpg"},{"@type":"ListItem","position":11,"url":"https://www.campuspick.com/activity/view?id=37326","name":"서울서부범죄피해자지원센터 2027년도 저스티온 1기 모집","image":"https://cf-tabs-image.campuspick.com/activity/1796776535268222_thumb.jpg"},{"@type":"ListItem","position":12,"url":"https://www.campuspick.com/activity/view?id=37324","name":"[모집] 2027 대학생 디지털홍보 크루 모집 (~12/24)","image":"https://cf-tabs-image.campuspick.com/activity/179673422767613_thumb.jpg"},{"@type":"ListItem","position":13,"url":"https://www.campuspick.com/activity/view?id=37323","name":"💎문화예술&스포츠와 함께하는 25기 청소년운영위원회 신규위원 모집💎","image":"https://cf-tabs-image.campuspick.com/activity/1796727855058683_thumb.jpg"},{"@type":"ListItem","position":14,"url":"https://www.campuspick.com/activity/view?id=37320","name":"렛유인 2027 상반기 스펙 정밀검진 무료 취업특강","image":"https://cf-tabs-image.campuspick.com/activity/1796720324458226_thumb.jpg"},{"@type":"ListItem","position":15,"url":"https://www.campuspick.com/activity/view?id=37319","name":"유니티 심포니 오케스트라(USO) 창단공연 청중단 모집","image":"https://cf-tabs-image.campuspick.com/activity/1796716468065565_thumb.jpg"},{"@type":"ListItem","position":16,"url":"https://www.campuspick.com/activity/view?id=37317","name":"2026 전북특별자치도 콘텐츠페어","image":"https://cf-tabs-image.campuspick.com/activity/1796716220549486_thumb.jpg"},{"@type":"ListItem","position":17,"url":"https://www.campuspick.com/activity/view?id=37316","name":"2026 대구 청년의 삶 문화와 정주를 잇다 포럼 참가 신청","image":"https://cf-tabs-image.campuspick.com/activity/1796709369155143_thumb.jpg"},{"@type":"ListItem","position":18,"url":"https://www.campuspick.com/activity/view?id=37313","name":"[무료ㆍ사전등록]2026 SEOULCon Source; Seoul","image":"https://cf-tabs-image.campuspick.com/activity/1796695329206200_thumb.jpg"},{"@type":"ListItem","position":19,"url":"https://www.campuspick.com/activity/view?id=37312","name":"🎓성 이냐시오 학교(야학) 신규교사 모집📚","image":"https://cf-tabs-image.campuspick.com/activity/1796694432810655_thumb.jpg"},{"@type":"ListItem","position":20,"url":"https://www.campuspick.com/activity/view?id=37310","name":"다운복지관 대학생 서포터즈 「나누밍」22기 모집","image":"https://cf-tabs-image.campuspick.com/activity/1796692206087875_thumb.jpg"},{"@type":"ListItem","position":21,"url":"https://www.campuspick.com/activity/view?id=37309","name":"\u003c2박 3일 건축 답사 워크숍 참가자 모집>","image":"https://cf-tabs-image.campuspick.com/activity/1796641853427704_thumb.jpg"},{"@type":"ListItem","position":22,"url":"https://www.campuspick.com/activity/view?id=37296","name":"[픽콘] 편의점 출력 대학생 서포터즈 「픽콘 캠퍼스 크루」 4기 모집","image":"https://cf-tabs-image.campuspick.com/activity/179663167991517_thumb.jpg"},{"@type":"ListItem","position":23,"url":"https://www.campuspick.com/activity/view?id=37294","name":"[유급 서포터즈] 글로벌 기업 숏폼 크리에이터 모집 | 최대 $1200","image":"https://cf-tabs-image.campuspick.com/activity/1796566102869707_thumb.jpg"},{"@type":"ListItem","position":24,"url":"https://www.campuspick.com/activity/view?id=37293","name":"[교육봉사] 태청야학 2026학년도 2학기 신입교사 모집 (9월 학기제)","image":"https://cf-tabs-image.campuspick.com/activity/17966486970996_thumb.jpg"}]}</script>
+    <div id="seo-fallback" hidden><section><h2>대외활동 모집 공고</h2><ul><li><a href="/activity/view?id=37342"><img src="https://cf-tabs-image.campuspick.com/activity/1796866017471508_thumb.jpg" alt="[꼬박꼬밥] 꼬밥 서포터즈 모집" loading="lazy" width="280" height="200"><h3>[꼬박꼬밥] 꼬밥 서포터즈 모집</h3><p>비브리브</p></a></li><li><a href="/activity/view?id=37341"><img src="https://cf-tabs-image.campuspick.com/activity/179682565531440_thumb.jpg" alt="[어센트] 에이블런 2026 채용설명회 (참석 시 서류 전형 면제)" loading="lazy" width="280" height="200"><h3>[어센트] 에이블런 2026 채용설명회 (참석 시 서류 전형 면제)</h3><p>어센트</p></a></li><li><a href="/activity/view?id=37340"><img src="https://cf-tabs-image.campuspick.com/activity/1796820252557249_thumb.jpg" alt="STARION NEXT 7 창립 앰버서더 1기 모집" loading="lazy" width="280" height="200"><h3>STARION NEXT 7 창립 앰버서더 1기 모집</h3><p>(주)스타리온파트너스</p></a></li><li><a href="/activity/view?id=37337"><img src="https://cf-tabs-image.campuspick.com/activity/1796802936642112_thumb.jpg" alt="[링글 프랩] 겨울방학 서포터즈 모집 | AI 마케팅 실무 + 모의고사 8회 무료" loading="lazy" width="280" height="200"><h3>[링글 프랩] 겨울방학 서포터즈 모집 | AI 마케팅 실무 + 모의고사 8회 무료</h3><p>링글</p></a></li><li><a href="/activity/view?id=37335"><img src="https://cf-tabs-image.campuspick.com/activity/1796799378266439_thumb.jpg" alt="[YBM] 토익 SNS 체험단 YBM 프렌즈 5기 모집" loading="lazy" width="280" height="200"><h3>[YBM] 토익 SNS 체험단 YBM 프렌즈 5기 모집</h3><p>YBM</p></a></li><li><a href="/activity/view?id=37333"><img src="https://cf-tabs-image.campuspick.com/activity/1796794402364744_thumb.jpg" alt="사랑의 열매 공모사업 &#39;마음한켠&#39; 또토링 멘토 모집" loading="lazy" width="280" height="200"><h3>사랑의 열매 공모사업 &#39;마음한켠&#39; 또토링 멘토 모집</h3><p>월곡청소년센터</p></a></li><li><a href="/activity/view?id=37331"><img src="https://cf-tabs-image.campuspick.com/activity/1796792306360703_thumb.jpg" alt="[도봉동청소년문화의집] 2026년 도봉구 디지털홍보단 참가자 모집" loading="lazy" width="280" height="200"><h3>[도봉동청소년문화의집] 2026년 도봉구 디지털홍보단 참가자 모집</h3><p>도봉동청소년문화의집</p></a></li><li><a href="/activity/view?id=37330"><img src="https://cf-tabs-image.campuspick.com/activity/1796790239766941_thumb.jpg" alt="시그널헌터 대학생 앰버서더 1기 크루 모집" loading="lazy" width="280" height="200"><h3>시그널헌터 대학생 앰버서더 1기 크루 모집</h3><p>핀업</p></a></li><li><a href="/activity/view?id=37329"><img src="https://cf-tabs-image.campuspick.com/activity/179678245691354_thumb.jpg" alt="2027 인스파이어 미래 장학금 지원사업 대학생 멘토단 모집 안내" loading="lazy" width="280" height="200"><h3>2027 인스파이어 미래 장학금 지원사업 대학생 멘토단 모집 안내</h3><p>초록우산</p></a></li><li><a href="/activity/view?id=37327"><img src="https://cf-tabs-image.campuspick.com/activity/1796866186305667_thumb.jpg" alt="서울YMCA 대학생 자원지도자 15기 모집" loading="lazy" width="280" height="200"><h3>서울YMCA 대학생 자원지도자 15기 모집</h3><p>서울YMCA</p></a></li><li><a href="/activity/view?id=37326"><img src="https://cf-tabs-image.campuspick.com/activity/1796776535268222_thumb.jpg" alt="서울서부범죄피해자지원센터 2027년도 저스티온 1기 모집" loading="lazy" width="280" height="200"><h3>서울서부범죄피해자지원센터 2027년도 저스티온 1기 모집</h3><p>서울서부범죄피해자지원센터</p></a></li><li><a href="/activity/view?id=37324"><img src="https://cf-tabs-image.campuspick.com/activity/179673422767613_thumb.jpg" alt="[모집] 2027 대학생 디지털홍보 크루 모집 (~12/24)" loading="lazy" width="280" height="200"><h3>[모집] 2027 대학생 디지털홍보 크루 모집 (~12/24)</h3><p>(사)금융과행복네트워크</p></a></li><li><a href="/activity/view?id=37323"><img src="https://cf-tabs-image.campuspick.com/activity/1796727855058683_thumb.jpg" alt="💎문화예술&amp;스포츠와 함께하는 25기 청소년운영위원회 신규위원 모집💎" loading="lazy" width="280" height="200"><h3>💎문화예술&amp;스포츠와 함께하는 25기 청소년운영위원회 신규위원 모집💎</h3><p>고양시청소년재단</p></a></li><li><a href="/activity/view?id=37320"><img src="https://cf-tabs-image.campuspick.com/activity/1796720324458226_thumb.jpg" alt="렛유인 2027 상반기 스펙 정밀검진 무료 취업특강" loading="lazy" width="280" height="200"><h3>렛유인 2027 상반기 스펙 정밀검진 무료 취업특강</h3><p>렛유인</p></a></li><li><a href="/activity/view?id=37319"><img src="https://cf-tabs-image.campuspick.com/activity/1796716468065565_thumb.jpg" alt="유니티 심포니 오케스트라(USO) 창단공연 청중단 모집" loading="lazy" width="280" height="200"><h3>유니티 심포니 오케스트라(USO) 창단공연 청중단 모집</h3><p>유니티 심포니 오케스트라</p></a></li><li><a href="/activity/view?id=37317"><img src="https://cf-tabs-image.campuspick.com/activity/1796716220549486_thumb.jpg" alt="2026 전북특별자치도 콘텐츠페어" loading="lazy" width="280" height="200"><h3>2026 전북특별자치도 콘텐츠페어</h3><p>전북특별자치도콘텐츠융합진흥원</p></a></li><li><a href="/activity/view?id=37316"><img src="https://cf-tabs-image.campuspick.com/activity/1796709369155143_thumb.jpg" alt="2026 대구 청년의 삶 문화와 정주를 잇다 포럼 참가 신청" loading="lazy" width="280" height="200"><h3>2026 대구 청년의 삶 문화와 정주를 잇다 포럼 참가 신청</h3><p>경북인문사회연구원 · 사회과학연구원</p></a></li><li><a href="/activity/view?id=37313"><img src="https://cf-tabs-image.campuspick.com/activity/1796695329206200_thumb.jpg" alt="[무료ㆍ사전등록]2026 SEOULCon Source; Seoul" loading="lazy" width="280" height="200"><h3>[무료ㆍ사전등록]2026 SEOULCon Source; Seoul</h3><p>서울경제진흥원</p></a></li><li><a href="/activity/view?id=37312"><img src="https://cf-tabs-image.campuspick.com/activity/1796694432810655_thumb.jpg" alt="🎓성 이냐시오 학교(야학) 신규교사 모집📚" loading="lazy" width="280" height="200"><h3>🎓성 이냐시오 학교(야학) 신규교사 모집📚</h3><p>서강대학교</p></a></li><li><a href="/activity/view?id=37310"><img src="https://cf-tabs-image.campuspick.com/activity/1796692206087875_thumb.jpg" alt="다운복지관 대학생 서포터즈 「나누밍」22기 모집" loading="lazy" width="280" height="200"><h3>다운복지관 대학생 서포터즈 「나누밍」22기 모집</h3><p>다운복지관</p></a></li><li><a href="/activity/view?id=37309"><img src="https://cf-tabs-image.campuspick.com/activity/1796641853427704_thumb.jpg" alt="&lt;2박 3일 건축 답사 워크숍 참가자 모집&gt;" loading="lazy" width="280" height="200"><h3>&lt;2박 3일 건축 답사 워크숍 참가자 모집&gt;</h3><p>중소벤처기업부</p></a></li><li><a href="/activity/view?id=37296"><img src="https://cf-tabs-image.campuspick.com/activity/179663167991517_thumb.jpg" alt="[픽콘] 편의점 출력 대학생 서포터즈 「픽콘 캠퍼스 크루」 4기 모집" loading="lazy" width="280" height="200"><h3>[픽콘] 편의점 출력 대학생 서포터즈 「픽콘 캠퍼스 크루」 4기 모집</h3><p>픽콘</p></a></li><li><a href="/activity/view?id=37294"><img src="https://cf-tabs-image.campuspick.com/activity/1796566102869707_thumb.jpg" alt="[유급 서포터즈] 글로벌 기업 숏폼 크리에이터 모집 | 최대 $1200" loading="lazy" width="280" height="200"><h3>[유급 서포터즈] 글로벌 기업 숏폼 크리에이터 모집 | 최대 $1200</h3><p>Educato</p></a></li><li><a href="/activity/view?id=37293"><img src="https://cf-tabs-image.campuspick.com/activity/17966486970996_thumb.jpg" alt="[교육봉사] 태청야학 2026학년도 2학기 신입교사 모집 (9월 학기제)" loading="lazy" width="280" height="200"><h3>[교육봉사] 태청야학 2026학년도 2학기 신입교사 모집 (9월 학기제)</h3><p>작은사랑 태청야학</p></a></li></ul></section></div>
+    <div id="app"></div>
+    <div id="bottom-popup"></div>
+    <script id="__INITIAL_STATE__" type="application/json">{"adServerUrl":"https://ad.campuspick.com","apiServerUrl":"https://api2.campuspick.com","webServerUrl":"https://www.campuspick.com","appInfo":{"appName":"","appVersion":"","osName":"","osVersion":""},"isLogged":false,"analytics":{"event":{"name":"view_activity_list"},"token":"0808c535cfd2c974104eef0fdcb00927","gatewayHost":"https://t.campuspick.com"},"pageName":"pages/activity/index","screenName":"대외활동 - 목록","sentryDSN":"https://225a8e77f4be4c4594ea218c39f4ef21@o4504002973597696.ingest.sentry.io/4504036836114432","sentryENV":"production","target":2,"targetName":"대외활동","targetPath":"activity","scrapCount":0}</script>
+  </body>
+</html>
