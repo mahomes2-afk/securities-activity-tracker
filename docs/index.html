@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>증권사 대외활동 모아보기</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --text: #1b1f24; --muted: #6a7380; --line: #e3e6ea;
+    --accent: #1f5fbf; --accent-soft: #e8f0fc; --urgent: #c2410c; --urgent-soft: #fdeee6;
+    --ok: #15803d; --ok-soft: #e7f6ec; --new: #7c3aed;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111418; --card: #1a1e24; --text: #e8eaed; --muted: #9aa3ad; --line: #2a3038;
+      --accent: #6ea1ef; --accent-soft: #1d2a3d; --urgent: #f59e6b; --urgent-soft: #3a2519;
+      --ok: #5fcf89; --ok-soft: #18301f; --new: #b392f5; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.5; }
+  header { padding: 20px 16px 8px; max-width: 960px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 13px; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
+  .summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0 16px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; cursor: pointer; }
+  .stat b { display: block; font-size: 22px; }
+  .stat span { color: var(--muted); font-size: 12px; }
+  .stat.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+  @media (max-width: 560px) { .summary { grid-template-columns: repeat(2, 1fr); } }
+  .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px;
+    padding: 5px 12px; font-size: 13px; cursor: pointer; }
+  .chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  input[type=search] { width: 100%; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--card); color: var(--text); font-size: 14px; margin-bottom: 10px; }
+  h2 { font-size: 16px; margin: 22px 0 8px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+  h2 small { color: var(--muted); font-weight: normal; font-size: 12px; }
+  .list { display: grid; gap: 8px; }
+  .item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+    display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; }
+  .item a.title { color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px; }
+  .item a.title:hover { color: var(--accent); }
+  .meta { color: var(--muted); font-size: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { background: var(--accent-soft); color: var(--accent); border-radius: 6px; padding: 1px 7px; font-size: 11px; font-weight: 600; }
+  .tag.new { background: transparent; color: var(--new); border: 1px solid var(--new); }
+  .dday { text-align: right; font-weight: 700; font-size: 14px; white-space: nowrap; }
+  .dday.urgent { color: var(--urgent); }
+  .right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+  select.status { font-size: 12px; padding: 3px 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--text); }
+  select.status.set { background: var(--ok-soft); color: var(--ok); border-color: var(--ok); font-weight: 600; }
+  .empty { color: var(--muted); font-size: 13px; padding: 12px; background: var(--card); border: 1px dashed var(--line); border-radius: 12px; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px; }
+  .links a { font-size: 13px; color: var(--accent); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 5px 10px; text-decoration: none; }
+  footer { color: var(--muted); font-size: 12px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>증권사 대외활동 모아보기</h1>
+  <div class="sub" id="updated">불러오는 중…</div>
+</header>
+<main>
+  <div class="summary">
+    <div class="stat" data-view="urgent"><b id="n-urgent">-</b><span>마감 임박 (7일 이내)</span></div>
+    <div class="stat" data-view="open"><b id="n-open">-</b><span>모집 중</span></div>
+    <div class="stat" data-view="soon"><b id="n-soon">-</b><span>곧 모집 예정</span></div>
+    <div class="stat" data-view="mine"><b id="n-mine">-</b><span>내 지원 현황</span></div>
+  </div>
+  <input type="search" id="q" placeholder="회사, 학회, 제목으로 검색">
+  <div class="filters" id="filters"></div>
+
+  <section id="sec-mine"><h2>내 지원 현황 <small>관심·지원 표시한 공고 (이 기기에 저장)</small></h2><div class="list" id="list-mine"></div></section>
+  <section id="sec-urgent"><h2>마감 임박 <small>7일 이내 마감</small></h2><div class="list" id="list-urgent"></div></section>
+  <section id="sec-open"><h2>모집 중</h2><div class="list" id="list-open"></div></section>
+  <section id="sec-soon"><h2>곧 모집 예정 <small>서울 연합학회 · 증권사 채용 시즌 (지난 모집 시기 기준)</small></h2><div class="list" id="list-soon"></div></section>
+  <section><h2>증권사 채용 사이트 바로가기</h2><div class="links" id="firm-links"></div></section>
+  <footer>공고 출처: 링커리어 · 매일 아침 7시 자동 업데이트 · 지원 상태는 이 브라우저에만 저장돼요.</footer>
+</main>
+<script>
+const STATUS = ["", "관심", "지원 예정", "지원 완료", "서류 합격", "최종 합격", "불합격"];
+const store = JSON.parse(localStorage.getItem("myStatus") || "{}");
+const saveStore = () => localStorage.setItem("myStatus", JSON.stringify(store));
+const CATS = ["전체", "증권사 인턴", "증권사 채용", "증권사 대외활동", "금융 인턴", "금융 대외활동", "연합학회"];
+let cat = "전체", view = null, data = { postings: [] }, clubs = [];
+
+// 증권사 채용 시즌 (일반적인 경향, 공고가 뜨면 '모집 중'으로 보임)
+const FIRM_SEASONS = [
+  { name: "증권사 하반기 체험형·PB 인턴", months: [9, 10], note: "NH투자증권 PB직무 체험형 인턴 등, 보통 10월 접수 → 겨울방학 근무" },
+  { name: "증권사 하계 인턴", months: [4, 5], note: "여름방학 인턴, 보통 4~5월 접수" },
+  { name: "증권사 하반기 대졸 신입 공채", months: [9, 10], note: "메리츠·NH 등 9~10월 접수" },
+];
+
+const today = new Date(); today.setHours(0, 0, 0, 0);
+const dday = s => s ? Math.round((new Date(s + "T00:00:00") - today) / 86400000) : null;
+const esc = s => (s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function card(p) {
+  const d = dday(p.close);
+  const isNew = p.first_seen && (today - new Date(p.first_seen + "T00:00:00")) / 86400000 <= 3;
+  const st = store[p.id] || "";
+  const ddayTxt = d === null ? "상시" : d < 0 ? "마감" : d === 0 ? "D-Day" : "D-" + d;
+  return `<div class="item">
+    <div>
+      <a class="title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+      <div class="meta"><span class="tag">${esc(p.category)}</span>${isNew ? '<span class="tag new">NEW</span>' : ""}
+        <span>${esc(p.org)}</span>${p.close ? `<span>· ~${p.close.slice(5).replace("-", "/")}</span>` : ""}</div>
+    </div>
+    <div class="right">
+      <div class="dday ${d !== null && d <= 7 && d >= 0 ? "urgent" : ""}">${ddayTxt}</div>
+      <select class="status ${st ? "set" : ""}" data-id="${esc(p.id)}">
+        ${STATUS.map(s => `<option value="${s}" ${s === st ? "selected" : ""}>${s || "상태 선택"}</option>`).join("")}
+      </select>
+    </div>
+  </div>`;
+}
+
+function soonCard(x) {
+  return `<div class="item"><div>
+      ${x.link ? `<a class="title" href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a>` : `<span class="title" style="font-weight:600">${esc(x.title)}</span>`}
+      <div class="meta"><span class="tag">${esc(x.tag)}</span><span>${esc(x.note)}</span></div>
+    </div><div class="right"><div class="dday">${esc(x.when)}</div></div></div>`;
+}
+
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const match = p => (cat === "전체" || p.category === cat) &&
+    (!q || `${p.title} ${p.org} ${p.category}`.toLowerCase().includes(q));
+  const live = data.postings.filter(p => { const d = dday(p.close); return d === null || d >= 0; });
+  const shown = live.filter(match);
+  const urgent = shown.filter(p => { const d = dday(p.close); return d !== null && d <= 7; });
+  const open = shown.filter(p => !urgent.includes(p));
+  const mine = data.postings.filter(p => store[p.id] && match(p));
+
+  // 곧 모집 예정: 지금 모집 중이 아닌 연합학회 + 증권사 시즌, 앞으로 3개월 안
+  const m = today.getMonth() + 1;
+  const ahead = mo => (mo - m + 12) % 12;  // 0 = 이번 달
+  const openText = live.map(p => `${p.title} ${p.org}`).join(" ");
+  let soon = [];
+  if (cat === "전체" || cat === "연합학회") {
+    clubs.forEach(c => {
+      if (c.keywords.some(k => openText.includes(k))) return;
+      const next = (c.recruit_months || []).map(ahead).filter(a => a <= 3).sort((a, b) => a - b)[0];
+      if (next === undefined) return;
+      soon.push({ title: `${c.name} · ${c.full_name}`, tag: "연합학회", note: `${c.field} · ${c.note}`, link: c.link, when: next === 0 ? "이번 달" : `${((m - 1 + next) % 12) + 1}월`, order: next });
+    });
+  }
+  if (cat === "전체" || cat.startsWith("증권사")) {
+    FIRM_SEASONS.forEach(s => {
+      const next = s.months.map(ahead).filter(a => a <= 3).sort((a, b) => a - b)[0];
+      if (next === undefined) return;
+      soon.push({ title: s.name, tag: "증권사 시즌", note: s.note, when: next === 0 ? "이번 달" : `${((m - 1 + next) % 12) + 1}월`, order: next });
+    });
+  }
+  soon = soon.filter(x => !q || `${x.title} ${x.note}`.toLowerCase().includes(q)).sort((a, b) => a.order - b.order);
+
+  const put = (id, arr, fn, emptyMsg) => {
+    document.getElementById(id).innerHTML = arr.length ? arr.map(fn).join("") : `<div class="empty">${emptyMsg}</div>`;
+  };
+  put("list-mine", mine, card, "아직 표시한 공고가 없어요. 공고 오른쪽의 '상태 선택'에서 관심이나 지원 완료를 고르면 여기에 모여요.");
+  put("list-urgent", urgent, card, "7일 안에 마감되는 공고가 없어요.");
+  put("list-open", open, card, "조건에 맞는 공고가 없어요.");
+  put("list-soon", soon, soonCard, "앞으로 3개월 안에 예정된 모집이 없어요.");
+  document.getElementById("n-urgent").textContent = urgent.length;
+  document.getElementById("n-open").textContent = open.length + urgent.length;
+  document.getElementById("n-soon").textContent = soon.length;
+  document.getElementById("n-mine").textContent = mine.length;
+  ["mine", "urgent", "open", "soon"].forEach(v => {
+    document.getElementById("sec-" + v).style.display = !view || view === v ? "" : "none";
+    document.querySelector(`.stat[data-view=${v}]`).classList.toggle("active", view === v);
+  });
+}
+
+document.getElementById("filters").innerHTML = CATS.map(c => `<button class="chip ${c === cat ? "on" : ""}" data-cat="${c}">${c}</button>`).join("");
+document.getElementById("filters").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  cat = b.dataset.cat;
+  document.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x.dataset.cat === cat));
+  render();
+});
+document.querySelectorAll(".stat").forEach(s => s.addEventListener("click", () => { view = view === s.dataset.view ? null : s.dataset.view; render(); }));
+document.getElementById("q").addEventListener("input", render);
+document.addEventListener("change", e => {
+  if (!e.target.matches("select.status")) return;
+  const id = e.target.dataset.id;
+  if (e.target.value) store[id] = e.target.value; else delete store[id];
+  saveStore(); render();
+});
+
+Promise.all([
+  fetch("data/postings.json", { cache: "no-store" }).then(r => r.json()),
+  fetch("data/clubs.json", { cache: "no-store" }).then(r => r.json()),
+]).then(([p, c]) => {
+  data = p; clubs = c.clubs || [];
+  document.getElementById("updated").textContent = `마지막 업데이트: ${p.updated_at} (한국 시간)`;
+  const links = Object.entries(p.firm_career_urls || {}).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`);
+  const rest = ["신한투자증권", "키움증권", "삼성증권", "하나증권", "대신증권", "유안타증권"].filter(n => !(n in (p.firm_career_urls || {})))
+    .map(n => `<a href="https://linkareer.com/search?keyword=${encodeURIComponent(n)}" target="_blank" rel="noopener">${n} (링커리어)</a>`);
+  document.getElementById("firm-links").innerHTML = links.concat(rest).join("");
+  render();
+}).catch(() => { document.getElementById("updated").textContent = "데이터를 불러오지 못했어요."; });
+</script>
+</body>
+</html>

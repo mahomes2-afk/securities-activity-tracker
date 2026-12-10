@@ -123,6 +123,13 @@ def main():
     print(Counter(p["category"] for p in postings))
     for p in new[:40]:
         print("NEW", p["category"], p["close"], p["org"], "|", p["title"])
+    notice = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else None
+    if notice and new:
+        lines = [f"오늘 새로 올라온 공고 {len(new)}건이에요.", ""]
+        for p in new:
+            close = f" (~{p['close']})" if p["close"] else ""
+            lines.append(f"- **[{p['category']}]** [{p['title']}]({p['url']}){close}")
+        notice.write_text("\n".join(lines), encoding="utf-8")
     if errors and not raw:
         sys.exit(1)
 
