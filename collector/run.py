@@ -18,11 +18,21 @@ def ms_to_date(ms):
     return datetime.fromtimestamp(ms / 1000, KST).strftime("%Y-%m-%d") if ms else None
 
 
-def firm_of(text):
+def firm_of(text, org):
     for firm, names in config.FIRMS.items():
         if any(n in text for n in names):
             return firm
+    if org.endswith("증권") or "투자증권" in org:
+        return org
     return None
+
+
+def is_finance(text):
+    for w in config.NOISE_WORDS:
+        text = text.replace(w, " ")
+    if any(k in text for k in config.FINANCE_KEYWORDS):
+        return True
+    return False
 
 
 def classify(a):
@@ -30,8 +40,8 @@ def classify(a):
     title, org = a.get("title") or "", a.get("organizationName") or ""
     text = f"{org} {title}"
     tid = int(a.get("activityTypeID") or 0)
-    firm = firm_of(text)
-    finance = any(k in text for k in config.FINANCE_KEYWORDS)
+    firm = firm_of(text, org)
+    finance = is_finance(text)
     if tid == 2:
         regions = [r["name"] for r in (a.get("regions") or [])]
         seoulish = not regions or any(r in ("서울", "온라인", "전국") for r in regions)
@@ -75,6 +85,7 @@ def main():
     for aid, a in raw.items():
         c = classify(a)
         if not c:
+            merged.pop(aid, None)
             continue
         cat, firm = c
         merged[aid] = {
