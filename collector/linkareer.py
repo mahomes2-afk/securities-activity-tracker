@@ -29,12 +29,20 @@ LIST_Q = """query($type: ID!, $page: Int!) {
 }""" % FIELDS
 
 
-def _post(query, variables):
-    r = requests.post(API, headers=HEADERS, json={"query": query, "variables": variables}, timeout=30)
-    body = r.json()
-    if body.get("errors"):
-        raise RuntimeError(f"linkareer graphql error: {body['errors'][:2]}")
-    return body["data"]
+def _post(query, variables, tries=5):
+    """요청 사이에 쉬고, 요청이 너무 많다는 응답(RATE_LIMITED)이면 기다렸다 다시 시도한다."""
+    for attempt in range(tries):
+        time.sleep(1.5)
+        r = requests.post(API, headers=HEADERS, json={"query": query, "variables": variables}, timeout=30)
+        body = r.json()
+        errs = body.get("errors") or []
+        if any((e.get("extensions") or {}).get("code") == "RATE_LIMITED" for e in errs):
+            time.sleep(20 * (attempt + 1))
+            continue
+        if errs:
+            raise RuntimeError(f"linkareer graphql error: {errs[:2]}")
+        return body["data"]
+    raise RuntimeError("linkareer graphql error: rate limited after retries")
 
 
 def search(q, pages=2, closed=False):
