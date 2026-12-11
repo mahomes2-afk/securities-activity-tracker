@@ -11,7 +11,6 @@ CLUBS_IN = ROOT / "data" / "clubs.json"
 CLUBS_OUT = ROOT / "docs" / "data" / "clubs.json"
 KST = timezone(timedelta(hours=9))
 TYPE_NAMES = {1: "대외활동", 2: "동아리", 3: "공모전", 4: "교육", 5: "채용"}
-KEEP_CLOSED_DAYS = 30
 
 
 def ms_to_date(ms):
@@ -72,6 +71,9 @@ def main():
         try:
             for a in linkareer.search(q):
                 raw[a["id"]] = a
+            # 마감된 공고도 모아서 '지난 공고'로 보관
+            for a in linkareer.search(q, pages=4, closed=True):
+                raw.setdefault(a["id"], a)
         except Exception as e:
             errors.append(f"search '{q}': {e}")
     for tid in (2, 5):
@@ -102,8 +104,8 @@ def main():
             "first_seen": prev.get(aid, {}).get("first_seen", today),
         }
 
-    cutoff = (now - timedelta(days=KEEP_CLOSED_DAYS)).strftime("%Y-%m-%d")
-    postings = [p for p in merged.values() if not p["close"] or p["close"] >= cutoff]
+    # 마감된 공고도 지우지 않고 모두 보관한다
+    postings = list(merged.values())
     postings.sort(key=lambda p: (p["close"] or "9999", p["title"] or ""))
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -115,7 +117,7 @@ def main():
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     CLUBS_OUT.write_text(CLUBS_IN.read_text(encoding="utf-8"), encoding="utf-8")
 
-    new = [p for p in postings if p["first_seen"] == today and p["id"] not in prev]
+    new = [p for p in postings if p["id"] not in prev and (not p["close"] or p["close"] >= today)]
     print(f"raw={len(raw)} kept={len(postings)} new={len(new)} errors={len(errors)}")
     for e in errors:
         print("ERROR", e)

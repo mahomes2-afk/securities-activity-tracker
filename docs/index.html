@@ -22,12 +22,15 @@
   h1 { font-size: 22px; margin: 0 0 4px; }
   .sub { color: var(--muted); font-size: 13px; }
   main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
-  .summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0 16px; }
+  .summary { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 12px 0 16px; }
   .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; cursor: pointer; }
   .stat b { display: block; font-size: 22px; }
   .stat span { color: var(--muted); font-size: 12px; }
   .stat.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
   @media (max-width: 560px) { .summary { grid-template-columns: repeat(2, 1fr); } }
+  .range { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; font-size: 13px; }
+  .range input[type=date] { padding: 5px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--text); font-size: 13px; }
+  .item.past { opacity: .75; }
   .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
   .chip { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px;
     padding: 5px 12px; font-size: 13px; cursor: pointer; }
@@ -66,6 +69,7 @@
     <div class="stat" data-view="open"><b id="n-open">-</b><span>모집 중</span></div>
     <div class="stat" data-view="soon"><b id="n-soon">-</b><span>곧 모집 예정</span></div>
     <div class="stat" data-view="mine"><b id="n-mine">-</b><span>내 지원 현황</span></div>
+    <div class="stat" data-view="past"><b id="n-past">-</b><span>지난 공고</span></div>
   </div>
   <input type="search" id="q" placeholder="회사, 학회, 제목으로 검색">
   <div class="filters" id="filters"></div>
@@ -74,6 +78,13 @@
   <section id="sec-urgent"><h2>마감 임박 <small>7일 이내 마감</small></h2><div class="list" id="list-urgent"></div></section>
   <section id="sec-open"><h2>모집 중</h2><div class="list" id="list-open"></div></section>
   <section id="sec-soon"><h2>곧 모집 예정 <small>서울 연합학회 · 증권사 채용 시즌 (지난 모집 시기 기준)</small></h2><div class="list" id="list-soon"></div></section>
+  <section id="sec-past"><h2>지난 공고 <small>모집이 끝난 공고 · 마감일 기준</small></h2>
+    <div class="range">
+      <input type="date" id="from"> ~ <input type="date" id="to">
+      <button class="chip" data-range="1">최근 1개월</button><button class="chip" data-range="3">3개월</button>
+      <button class="chip" data-range="6">6개월</button><button class="chip" data-range="12">1년</button>
+    </div>
+    <div class="list" id="list-past"></div></section>
   <section><h2>증권사 채용 사이트 바로가기</h2><div class="links" id="firm-links"></div></section>
   <footer>공고 출처: 링커리어 · 매일 아침 7시 자동 업데이트 · 지원 상태는 이 브라우저에만 저장돼요.</footer>
 </main>
@@ -97,10 +108,11 @@ const esc = s => (s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 
 function card(p) {
   const d = dday(p.close);
-  const isNew = p.first_seen && (today - new Date(p.first_seen + "T00:00:00")) / 86400000 <= 3;
+  const closed = d !== null && d < 0;
+  const isNew = !closed && p.first_seen && (today - new Date(p.first_seen + "T00:00:00")) / 86400000 <= 3;
   const st = store[p.id] || "";
   const ddayTxt = d === null ? "상시" : d < 0 ? "마감" : d === 0 ? "D-Day" : "D-" + d;
-  return `<div class="item">
+  return `<div class="item ${closed ? "past" : ""}">
     <div>
       <a class="title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
       <div class="meta"><span class="tag">${esc(p.category)}</span>${isNew ? '<span class="tag new">NEW</span>' : ""}
@@ -116,7 +128,7 @@ function card(p) {
 }
 
 function soonCard(x) {
-  return `<div class="item"><div>
+  return `<div class="item ${closed ? "past" : ""}"><div>
       ${x.link ? `<a class="title" href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a>` : `<span class="title" style="font-weight:600">${esc(x.title)}</span>`}
       <div class="meta"><span class="tag">${esc(x.tag)}</span><span>${esc(x.note)}</span></div>
     </div><div class="right"><div class="dday">${esc(x.when)}</div></div></div>`;
@@ -131,6 +143,10 @@ function render() {
   const urgent = shown.filter(p => { const d = dday(p.close); return d !== null && d <= 7; });
   const open = shown.filter(p => !urgent.includes(p));
   const mine = data.postings.filter(p => store[p.id] && match(p));
+  const from = document.getElementById("from").value, to = document.getElementById("to").value;
+  const past = data.postings.filter(p => { const d = dday(p.close); return d !== null && d < 0; })
+    .filter(p => match(p) && (!from || p.close >= from) && (!to || p.close <= to))
+    .sort((a, b) => b.close.localeCompare(a.close));
 
   // 곧 모집 예정: 지금 모집 중이 아닌 연합학회 + 증권사 시즌, 앞으로 3개월 안
   const m = today.getMonth() + 1;
@@ -161,11 +177,13 @@ function render() {
   put("list-urgent", urgent, card, "7일 안에 마감되는 공고가 없어요.");
   put("list-open", open, card, "조건에 맞는 공고가 없어요.");
   put("list-soon", soon, soonCard, "앞으로 3개월 안에 예정된 모집이 없어요.");
+  put("list-past", past, card, "이 기간에 마감된 공고가 없어요. 기간을 넓혀 보세요.");
+  document.getElementById("n-past").textContent = past.length;
   document.getElementById("n-urgent").textContent = urgent.length;
   document.getElementById("n-open").textContent = open.length + urgent.length;
   document.getElementById("n-soon").textContent = soon.length;
   document.getElementById("n-mine").textContent = mine.length;
-  ["mine", "urgent", "open", "soon"].forEach(v => {
+  ["mine", "urgent", "open", "soon", "past"].forEach(v => {
     document.getElementById("sec-" + v).style.display = !view || view === v ? "" : "none";
     document.querySelector(`.stat[data-view=${v}]`).classList.toggle("active", view === v);
   });
@@ -175,11 +193,22 @@ document.getElementById("filters").innerHTML = CATS.map(c => `<button class="chi
 document.getElementById("filters").addEventListener("click", e => {
   const b = e.target.closest(".chip"); if (!b) return;
   cat = b.dataset.cat;
-  document.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x.dataset.cat === cat));
+  document.querySelectorAll("#filters .chip").forEach(x => x.classList.toggle("on", x.dataset.cat === cat));
   render();
 });
 document.querySelectorAll(".stat").forEach(s => s.addEventListener("click", () => { view = view === s.dataset.view ? null : s.dataset.view; render(); }));
 document.getElementById("q").addEventListener("input", render);
+const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+function setRange(months) {
+  const f = new Date(today); f.setMonth(f.getMonth() - months);
+  const y = new Date(today); y.setDate(y.getDate() - 1);
+  document.getElementById("from").value = ymd(f); document.getElementById("to").value = ymd(y);
+  document.querySelectorAll(".range .chip").forEach(c => c.classList.toggle("on", c.dataset.range == months));
+}
+setRange(3);
+document.querySelector(".range").addEventListener("click", e => { const b = e.target.closest(".chip"); if (b) { setRange(+b.dataset.range); render(); } });
+["from", "to"].forEach(id => document.getElementById(id).addEventListener("change", () => {
+  document.querySelectorAll(".range .chip").forEach(c => c.classList.remove("on")); render(); }));
 document.addEventListener("change", e => {
   if (!e.target.matches("select.status")) return;
   const id = e.target.dataset.id;

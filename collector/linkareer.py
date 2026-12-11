@@ -11,8 +11,8 @@ HEADERS = {
 }
 FIELDS = "id title organizationName activityTypeID jobTypes recruitStartAt recruitCloseAt createdAt status regions { name }"
 
-SEARCH_Q = """query($q: String!, $page: Int!) {
-  activitySearch(filterBy: {isClosed: false, query: $q},
+SEARCH_Q = """query($q: String!, $page: Int!, $closed: Boolean!) {
+  activitySearch(filterBy: {isClosed: $closed, query: $q},
                  orderBy: {direction: DESC, field: RELEVANCE},
                  pagination: {page: $page, pageSize: 50}) {
     totalCount
@@ -37,10 +37,11 @@ def _post(query, variables):
     return body["data"]
 
 
-def search(q, pages=2):
+def search(q, pages=2, closed=False):
+    """closed=True 이면 마감된 공고를 가져온다."""
     out = []
     for page in range(1, pages + 1):
-        data = _post(SEARCH_Q, {"q": q, "page": page})["activitySearch"]
+        data = _post(SEARCH_Q, {"q": q, "page": page, "closed": closed})["activitySearch"]
         nodes = [n["source"] for n in data["nodes"] if n.get("source")]
         out += nodes
         if len(nodes) < 50:
