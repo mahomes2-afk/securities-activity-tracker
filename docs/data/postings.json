@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 11:52",
+ "updated_at": "2026-12-11 11:54",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -7,14 +7,7 @@
   "미래에셋증권": "https://career.miraeasset.com/",
   "한국투자증권": "https://recruit.truefriend.com/"
  },
- "errors": [
-  "search '투자 동아리': linkareer graphql error: [{'message': 'Rate limit exceeded', 'extensions': {'code': 'RATE_LIMITED'}}]",
-  "search '금융 동아리': linkareer graphql error: [{'message': 'Rate limit exceeded', 'extensions': {'code': 'RATE_LIMITED'}}]",
-  "search '금융 학회': linkareer graphql error: [{'message': 'Rate limit exceeded', 'extensions': {'code': 'RATE_LIMITED'}}]",
-  "search '경제 학회': linkareer graphql error: [{'message': 'Rate limit exceeded', 'extensions': {'code': 'RATE_LIMITED'}}]",
-  "search '연합동아리 투자': linkareer graphql error: [{'message': 'Rate limit exceeded', 'extensions': {'code': 'RATE_LIMITED'}}]",
-  "search '연합동아리 경제': linkareer graphql error: [{'message': 'Rate limit exceeded', 'extensions': {'code': 'RATE_LIMITED'}}]"
- ],
+ "errors": [],
  "postings": [
   {
    "id": "625",
@@ -82,6 +75,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "3203",
+   "title": "[대학생 경제/투자 연합 동아리 UFIC] 대학생 경제/투자 연합동아리 UFIC",
+   "org": "대학생 경제/투자 연합 동아리 UFIC",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2017-03-15",
+   "close": "2017-03-02",
+   "url": "https://linkareer.com/activity/3203",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "4060",
    "title": "한국투자증권 Bankis 금융열정단 모집",
    "org": "한국투자증권",
@@ -91,6 +97,19 @@
    "start": "2017-04-12",
    "close": "2017-04-23",
    "url": "https://linkareer.com/activity/4060",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "3979",
+   "title": "주식투자연합동아리 금수저 1기 모집",
+   "org": "주식투자연합동아리 금수저",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2017-04-10",
+   "close": "2017-04-26",
+   "url": "https://linkareer.com/activity/3979",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -130,6 +149,71 @@
    "start": "2017-04-12",
    "close": "2017-04-30",
    "url": "https://linkareer.com/activity/4031",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "4510",
+   "title": "한국경제신문 2017 TESAT 동아리대항전",
+   "org": "한국경제신문",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2017-03-27",
+   "close": "2017-05-01",
+   "url": "https://linkareer.com/activity/4510",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "5514",
+   "title": "주식투자연합동아리 금수저 1.5기 추가모집",
+   "org": "주식투자연합동아리 금수저",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2017-05-29",
+   "close": "2017-06-06",
+   "url": "https://linkareer.com/activity/5514",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "5759",
+   "title": "시사경제연합동아리 The First 18기 모집",
+   "org": "시사경제연합동아리 The First",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2017-06-07",
+   "close": "2017-07-04",
+   "url": "https://linkareer.com/activity/5759",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "5863",
+   "title": "아시아금융학회 2017 서울아시아금융포럼 참가자 6기 모집",
+   "org": "아시아금융학회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2017-06-08",
+   "close": "2017-07-05",
+   "url": "https://linkareer.com/activity/5863",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "6512",
+   "title": "경제연합동아리 FRI 11기 모집",
+   "org": "경제연합동아리 FRI",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2017-06-26",
+   "close": "2017-07-12",
+   "url": "https://linkareer.com/activity/6512",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -238,6 +322,45 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "8231",
+   "title": "[S.E.S] 경제/경영/시사 연합동아리 S.E.S에서 9기 회원을 모집합니다!! (~09.03)",
+   "org": "S.E.S",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2017-08-10",
+   "close": "2017-09-03",
+   "url": "https://linkareer.com/activity/8231",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "8573",
+   "title": "★☆경영/경제/시사 연합동아리 S.E.S 9기 모집★☆",
+   "org": "S.E.S",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2017-08-10",
+   "close": "2017-09-03",
+   "url": "https://linkareer.com/activity/8573",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "8561",
+   "title": "대학생연합주식동아리 워닝펀드 9-2기 모집",
+   "org": "대학생연합주식동아리 워닝펀드",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2017-08-16",
+   "close": "2017-09-03",
+   "url": "https://linkareer.com/activity/8561",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "9013",
    "title": "동부증권 인사팀 인턴 모집 공고",
    "org": "동부증권",
@@ -329,6 +452,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "10654",
+   "title": "대학생연합 경제·경영 동아리 EIC",
+   "org": "EIC",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2017-11-13",
+   "close": "2017-11-16",
+   "url": "https://linkareer.com/activity/10654",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "10146",
    "title": "주식투자연합동아리 골드스푼 부원 모집",
    "org": "주식투자연합동아리 골드스푼",
@@ -364,6 +500,19 @@
    "start": "2017-12-07",
    "close": "2017-12-29",
    "url": "https://linkareer.com/activity/11114",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "11244",
+   "title": "시사경제연합동아리 The First",
+   "org": "시사경제연합동아리 The First",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2017-12-04",
+   "close": "2018-01-02",
+   "url": "https://linkareer.com/activity/11244",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -524,6 +673,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "14463",
+   "title": "[한국경제신문] 대학(원)생 산업안전 퀴즈배틀",
+   "org": "한국경제신문",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2018-05-21",
+   "close": "2018-06-24",
+   "url": "https://linkareer.com/activity/14463",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "14758",
    "title": "[주식투자연합동아리 골드스푼] 부원 모집",
    "org": "주식투자연합동아리 골드스푼",
@@ -533,6 +695,32 @@
    "start": "2018-06-01",
    "close": "2018-06-29",
    "url": "https://linkareer.com/activity/14758",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "14926",
+   "title": "[대학생연합경제동아리 이코르] 8기 신입부원 모집",
+   "org": "대학생연합경제동아리 이코르",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2018-06-09",
+   "close": "2018-07-06",
+   "url": "https://linkareer.com/activity/14926",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "15427",
+   "title": "[FRI:경제/금융 연합 동아리] 13기 부원 모집",
+   "org": "FRI [경제/금융 연합 동아리]",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2018-07-01",
+   "close": "2018-07-12",
+   "url": "https://linkareer.com/activity/15427",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -576,6 +764,97 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "15901",
+   "title": "[EIC] 대학생연합 경제·경영 동아리 EIC 부원 모집",
+   "org": "EIC",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2018-07-29",
+   "close": "2018-08-20",
+   "url": "https://linkareer.com/activity/15901",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "16399",
+   "title": "FCB금융학회  핀테크 인턴십 연계 프로젝트",
+   "org": "FCB금융학회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2018-08-13",
+   "close": "2018-08-29",
+   "url": "https://linkareer.com/activity/16399",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "16419",
+   "title": "FCB금융학회 서울 IB 프로젝트",
+   "org": "FCB금융학회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2018-08-27",
+   "close": "2018-09-13",
+   "url": "https://linkareer.com/activity/16419",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "16423",
+   "title": "FCB금융학회 뉴욕 IB 프로젝트",
+   "org": "FCB금융학회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2018-08-15",
+   "close": "2018-09-27",
+   "url": "https://linkareer.com/activity/16423",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "16638",
+   "title": "FCB금융학회 홍콩 IB 프로젝트",
+   "org": "FCB금융학회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2018-09-10",
+   "close": "2018-09-27",
+   "url": "https://linkareer.com/activity/16638",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "16951",
+   "title": "FCB금융학회 글로벌 IB 프로젝트",
+   "org": "FCB금융학회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2018-10-08",
+   "close": "2018-10-30",
+   "url": "https://linkareer.com/activity/16951",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "16975",
+   "title": "FCB금융학회 글로벌 리서치 프로젝트",
+   "org": "FCB금융학회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2018-10-11",
+   "close": "2018-10-30",
+   "url": "https://linkareer.com/activity/16975",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "17484",
    "title": "[삼성증권] 삼성증권 대학생 봉사단 YAHO 10기 모집 (~12/31)",
    "org": "삼성증권",
@@ -585,6 +864,32 @@
    "start": "2018-12-03",
    "close": "2018-12-31",
    "url": "https://linkareer.com/activity/17484",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "17688",
+   "title": "THE FIRST 시사경제연합동아리",
+   "org": "THE FIRST",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2018-12-14",
+   "close": "2019-01-01",
+   "url": "https://linkareer.com/activity/17688",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "17860",
+   "title": "대학생 경제ㆍ금융 연합 동아리 FRI",
+   "org": "FRI",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2019-01-01",
+   "close": "2019-01-10",
+   "url": "https://linkareer.com/activity/17860",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -628,6 +933,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "19868",
+   "title": "KEB 하나은행 YOUNG HANA 마케팅 크루 모집",
+   "org": "KEB 하나은행",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2019-03-04",
+   "close": "2019-03-17",
+   "url": "https://linkareer.com/activity/19868",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "20610",
    "title": "서민금융진흥원 서민금융 대학생 서포터즈 2기 모집",
    "org": "서민금융진흥원",
@@ -654,6 +972,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "21494",
+   "title": "예비창업패키지 4차 산업혁명 - 핀테크 분야 청년 예비창업자 모집",
+   "org": "공모전사무국",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2019-04-08",
+   "close": "2019-05-07",
+   "url": "https://linkareer.com/activity/21494",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "21711",
    "title": "[한국투자증권] 2019 한국투자증권 채용연계형 인턴 공개 채용 (~5/13)",
    "org": "한국투자증권",
@@ -663,6 +994,19 @@
    "start": "2019-04-24",
    "close": "2019-05-13",
    "url": "https://linkareer.com/activity/21711",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "22553",
+   "title": "CFA 한국협회와 함께하는 '금융권 직무 토크쇼'",
+   "org": "전국대학생투자동아리연합 UIC",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2019-05-15",
+   "close": "2019-05-17",
+   "url": "https://linkareer.com/activity/22553",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -745,6 +1089,32 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "24679",
+   "title": "THE FIRST 시사경제연합동아리 모집",
+   "org": "THE FIRST",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2019-06-01",
+   "close": "2019-07-09",
+   "url": "https://linkareer.com/activity/24679",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "24640",
+   "title": "대학생 금융·경제 연합동아리 FRI 15기 모집",
+   "org": "FRI",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2019-07-08",
+   "close": "2019-07-17",
+   "url": "https://linkareer.com/activity/24640",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "25181",
    "title": "KB금융그룹 대학생 서포터즈 KB별난청춘 3기 모집",
    "org": "KB금융그룹",
@@ -784,6 +1154,32 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "25579",
+   "title": "KEB하나은행 영하나 마케팅크루 2기 모집",
+   "org": "KEB하나은행",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2019-07-29",
+   "close": "2019-08-18",
+   "url": "https://linkareer.com/activity/25579",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "26475",
+   "title": "한국경제신문 비만 25초 영화제",
+   "org": "한국경제신문",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2019-08-20",
+   "close": "2019-09-17",
+   "url": "https://linkareer.com/activity/26475",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "27400",
    "title": "JB금융그룹 대학생 SNS 홍보대사 1기 모집",
    "org": "JB 금융그룹",
@@ -793,6 +1189,19 @@
    "start": "2019-09-16",
    "close": "2019-10-07",
    "url": "https://linkareer.com/activity/27400",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "26052",
+   "title": "한국부동산경제단체연합회 부동산산업의 날 웹툰 제 4회 공모전",
+   "org": "한국부동산경제단체연합회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2019-07-23",
+   "close": "2019-10-18",
+   "url": "https://linkareer.com/activity/26052",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -832,6 +1241,32 @@
    "start": "2019-12-02",
    "close": "2019-12-22",
    "url": "https://linkareer.com/activity/30623",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "31099",
+   "title": "대학생 경제금융 연합동아리 FRI 16기 모집",
+   "org": "FRI",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2019-12-22",
+   "close": "2019-12-31",
+   "url": "https://linkareer.com/activity/31099",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "31061",
+   "title": "시사경제 연합동아리 The First 23기 모집",
+   "org": "대학생 연합동아리",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2019-12-08",
+   "close": "2019-12-31",
+   "url": "https://linkareer.com/activity/31061",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -884,6 +1319,19 @@
    "start": "2020-02-01",
    "close": "2020-02-14",
    "url": "https://linkareer.com/activity/32917",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "32953",
+   "title": "대학생연합 주식경제동아리 위닝펀드 12기 모집",
+   "org": "위닝펀드",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2020-02-08",
+   "close": "2020-03-04",
+   "url": "https://linkareer.com/activity/32953",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -1083,6 +1531,32 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "42096",
+   "title": "THE FIRST 시사경제연합동아리",
+   "org": "THE FIRST",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2020-07-08",
+   "close": "2020-07-17",
+   "url": "https://linkareer.com/activity/42096",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "39745",
+   "title": "한국경제신문 제2회 비만 25초 영화제",
+   "org": "한국경제신문",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2020-06-02",
+   "close": "2020-07-17",
+   "url": "https://linkareer.com/activity/39745",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "42274",
    "title": "2020 해외대 채용연계형 인턴 공개채용",
    "org": "한국투자증권",
@@ -1092,6 +1566,19 @@
    "start": "2020-07-03",
    "close": "2020-07-20",
    "url": "https://linkareer.com/activity/42274",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "43244",
+   "title": "대학경제연합동아리 이코르",
+   "org": "이코르",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2020-07-23",
+   "close": "2020-08-12",
+   "url": "https://linkareer.com/activity/43244",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -1170,6 +1657,19 @@
    "start": "2020-09-01",
    "close": "2020-09-18",
    "url": "https://linkareer.com/activity/46509",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "44452",
+   "title": "핀테크 해커톤 및 아이디어, 논문 공모전 참가팀 모집",
+   "org": "핀테크기술지원센터",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2020-08-07",
+   "close": "2020-09-20",
+   "url": "https://linkareer.com/activity/44452",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -1317,6 +1817,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "53349",
+   "title": "THE FIRST 시사경제연합동아리",
+   "org": "THE FIRST",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2020-12-23",
+   "close": "2021-01-10",
+   "url": "https://linkareer.com/activity/53349",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "54131",
    "title": "인사총무팀 신입/경력 채용",
    "org": "메리츠증권",
@@ -1326,6 +1839,19 @@
    "start": "2021-01-07",
    "close": "2021-01-14",
    "url": "https://linkareer.com/activity/54131",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "53514",
+   "title": "대학생 경제 금융 연합동아리 FRI 18기 모집",
+   "org": "FRI",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2020-12-28",
+   "close": "2021-01-15",
+   "url": "https://linkareer.com/activity/53514",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -1365,6 +1891,19 @@
    "start": "2021-01-19",
    "close": "2021-01-27",
    "url": "https://linkareer.com/activity/54752",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "55252",
+   "title": "대학경제연합동아리 이코르",
+   "org": "이코르",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2021-01-28",
+   "close": "2021-02-10",
+   "url": "https://linkareer.com/activity/55252",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -1525,6 +2064,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "59587",
+   "title": "제15기 하나금융그룹 SMART 홍보대사 모집",
+   "org": "하나금융그룹",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2021-04-12",
+   "close": "2021-05-02",
+   "url": "https://linkareer.com/activity/59587",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "60381",
    "title": "총 00명! 2021년 전역장교 신입사원 공개채용",
    "org": "한국투자증권",
@@ -1668,6 +2220,32 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "62196",
+   "title": "(주)한국FP협회 대학생 재무설계 공모전",
+   "org": "(주)한국FP협회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2021-05-17",
+   "close": "2021-06-30",
+   "url": "https://linkareer.com/activity/62196",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "64175",
+   "title": "대학생 경제·금융연합동아리 FRI",
+   "org": "대학생 경제·금융연합동아리 FRI",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2021-06-25",
+   "close": "2021-07-11",
+   "url": "https://linkareer.com/activity/64175",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "64525",
    "title": " IT본부 신입/경력지원 모집",
    "org": "유안타증권",
@@ -1677,6 +2255,19 @@
    "start": "2021-07-01",
    "close": "2021-07-14",
    "url": "https://linkareer.com/activity/64525",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "64342",
+   "title": "더퍼스트 대학생 시사경제 연합 동아리",
+   "org": "더퍼스트",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2021-07-01",
+   "close": "2021-07-18",
+   "url": "https://linkareer.com/activity/64342",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -1703,6 +2294,19 @@
    "start": "2021-08-02",
    "close": "2021-08-09",
    "url": "https://linkareer.com/activity/66621",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "58992",
+   "title": "제 5회 금융보안원 논문 공모전",
+   "org": "금융보안원",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2021-04-01",
+   "close": "2021-08-31",
+   "url": "https://linkareer.com/activity/58992",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -1928,6 +2532,32 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "75278",
+   "title": "[시사경제 연합동아리] The First",
+   "org": "The First",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2021-12-26",
+   "close": "2022-01-09",
+   "url": "https://linkareer.com/activity/75278",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "75282",
+   "title": "FRI 대학생 경제·금융연합동아리 FRI에서 20기 신입기수를 모집합니다!",
+   "org": "대학생 경제·금융연합동아리 FRI | 20 기",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2021-12-27",
+   "close": "2022-01-14",
+   "url": "https://linkareer.com/activity/75282",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "77609",
    "title": "대체투자운용본부 인턴직 채용",
    "org": "바로자산운용",
@@ -1980,6 +2610,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "78544",
+   "title": "[위닝펀드] 대학생연합 주식경제동아리 위닝펀드에서 14-1기 신입회원을 모집합니다! (~2/25)",
+   "org": "위닝펀드",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2022-02-07",
+   "close": "2022-02-25",
+   "url": "https://linkareer.com/activity/78544",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "80162",
    "title": "Synthetic Service팀 채용",
    "org": "메리츠증권",
@@ -2028,6 +2671,19 @@
    "start": "2022-03-04",
    "close": "2022-03-13",
    "url": "https://linkareer.com/activity/80921",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "80764",
+   "title": "제2회 IBK 학술논문 연구지원사업 공모",
+   "org": "IBK경제연구소",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2022-03-04",
+   "close": "2022-03-20",
+   "url": "https://linkareer.com/activity/80764",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -2409,6 +3065,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "94807",
+   "title": "[시사경제 연합동아리] The First",
+   "org": "The First",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2022-07-07",
+   "close": "2022-07-22",
+   "url": "https://linkareer.com/activity/94807",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "94510",
    "title": "기업분석팀 애널리스트 모집",
    "org": "유안타증권",
@@ -2444,6 +3113,19 @@
    "start": "2022-07-13",
    "close": "2022-07-28",
    "url": "https://linkareer.com/activity/95594",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "95714",
+   "title": "대학생 경제·금융연합동아리 FRI에서 21기 신입기수를 모집합니다!",
+   "org": "FRI",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2022-07-13",
+   "close": "2022-07-29",
+   "url": "https://linkareer.com/activity/95714",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -2548,6 +3230,19 @@
    "start": "2022-08-04",
    "close": "2022-08-17",
    "url": "https://linkareer.com/activity/98642",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "83887",
+   "title": "제6회 금융보안원 논문 공모전(8/31)",
+   "org": "금융보안원",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2022-04-04",
+   "close": "2022-08-31",
+   "url": "https://linkareer.com/activity/83887",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -3007,6 +3702,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "113938",
+   "title": "겨울방학 인턴 채용공고",
+   "org": "트러스톤자산운용",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2022-12-05",
+   "close": "2022-12-15",
+   "url": "https://linkareer.com/activity/113938",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "114257",
    "title": "유안타증권 지점 업무직원 채용",
    "org": "유안타증권",
@@ -3042,6 +3750,19 @@
    "start": "2022-12-15",
    "close": "2022-12-23",
    "url": "https://linkareer.com/activity/114552",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "114359",
+   "title": "NH농협은행 대학생봉사단 N돌핀 11기 모집",
+   "org": "농협은행 주식회사",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2022-12-19",
+   "close": "2022-12-28",
+   "url": "https://linkareer.com/activity/114359",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -3085,6 +3806,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "115812",
+   "title": "2023년 하나은행 대학생 소비자 패널 모집",
+   "org": "하나은행",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2022-12-26",
+   "close": "2023-01-06",
+   "url": "https://linkareer.com/activity/115812",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "116710",
    "title": "[유안타증권] 기업분석팀 RA 신입사원 채용",
    "org": "유안타증권",
@@ -3094,6 +3828,19 @@
    "start": "2023-01-05",
    "close": "2023-01-16",
    "url": "https://linkareer.com/activity/116710",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "116849",
+   "title": "[S.E.S] 경제/경영/ 시사 연합동아리 S.E.S 20기 모집",
+   "org": "경제/경영/ 시사 연합동아리 S.E.S",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2023-01-06",
+   "close": "2023-01-18",
+   "url": "https://linkareer.com/activity/116849",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -3445,6 +4192,19 @@
    "start": "2023-03-15",
    "close": "2023-05-03",
    "url": "https://linkareer.com/activity/127753",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "129040",
+   "title": "2023 제9회 DB GAPS 투자대회",
+   "org": "DB금융투자",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2023-04-10",
+   "close": "2023-05-05",
+   "url": "https://linkareer.com/activity/129040",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -3904,6 +4664,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "140388",
+   "title": "[2023 Summer] 대학생연합투자동아리 UFIC 18기 모집 (~2023년 7월 12일)",
+   "org": "UFIC",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2023-06-27",
+   "close": "2023-07-12",
+   "url": "https://linkareer.com/activity/140388",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "135053",
    "title": "제39기 신한은행 대학생 홍보대사 모집",
    "org": "주식회사 신한은행",
@@ -3926,6 +4699,19 @@
    "start": "2023-07-04",
    "close": "2023-07-17",
    "url": "https://linkareer.com/activity/140867",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "143024",
+   "title": "?? 경제/경영/시사 연합 동아리 S.E.S 21기 모집 ??",
+   "org": "SES 경제경영 연합동아리",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2023-07-18",
+   "close": "2023-07-22",
+   "url": "https://linkareer.com/activity/143024",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -3991,6 +4777,19 @@
    "start": "2023-07-14",
    "close": "2023-07-25",
    "url": "https://linkareer.com/activity/142704",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "143484",
+   "title": "패밀리오피스 자기자본 운용부서 (주식 리서치 업무)",
+   "org": "교남",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2023-07-20",
+   "close": "2023-07-28",
+   "url": "https://linkareer.com/activity/143484",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -4086,6 +4885,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "148554",
+   "title": "[PaperShop] 금융도메인에서의 생성형 언어모델의 역할과 미래",
+   "org": "주식회사 모두의연구소",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2023-08-24",
+   "close": "2023-08-26",
+   "url": "https://linkareer.com/activity/148554",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "148324",
    "title": "[신한투자증권] 대학생 체험형 인턴사원 공개채용_M&A부",
    "org": "신한투자증권",
@@ -4121,6 +4933,32 @@
    "start": "2023-08-15",
    "close": "2023-08-30",
    "url": "https://linkareer.com/activity/147123",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "134011",
+   "title": "[추천공모전] 제7회 금융보안원 논문공모전(~8.31)",
+   "org": "금융보안원, 금융정보보호협의회, 금융보안포럼",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2023-05-01",
+   "close": "2023-08-31",
+   "url": "https://linkareer.com/activity/134011",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "128355",
+   "title": "제7회 금융보안원 논문공모전",
+   "org": "금융보안원",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2023-04-03",
+   "close": "2023-08-31",
+   "url": "https://linkareer.com/activity/128355",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -4866,6 +5704,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "166198",
+   "title": "[아시아경제신문x부트캠프] 핵심만 뽑은 3개월 단기 속성반, 취업 위한 데이터 산업분야 프로젝트 기획자 양성 부트캠프(~2/7)",
+   "org": "(주)아시아경제",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2024-01-01",
+   "close": "2024-02-14",
+   "url": "https://linkareer.com/activity/166198",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "168405",
    "title": "[유안타증권] OTC운용팀 신입/경력직원 채용",
    "org": "유안타증권",
@@ -4901,6 +5752,19 @@
    "start": "2024-02-15",
    "close": "2024-02-19",
    "url": "https://linkareer.com/activity/170007",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "169475",
+   "title": "[아시아경제신문] 중식 제공, 비전공자 특화, 소수정예 취업 특별관리, '데이터 전문가&기획자(PM)양성과정' ( ~2/19)",
+   "org": "(주)아시아경제",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2024-02-01",
+   "close": "2024-02-19",
+   "url": "https://linkareer.com/activity/169475",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -5226,6 +6090,19 @@
    "start": "2024-04-09",
    "close": "2024-04-19",
    "url": "https://linkareer.com/activity/176785",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "167586",
+   "title": "[경제동아리] 콩두: 콩쥐의 두꺼비",
+   "org": "[경제동아리] 콩두: 콩쥐의 두꺼비 연합동아리에서 동아리원 모집",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2024-01-26",
+   "close": "2024-04-25",
+   "url": "https://linkareer.com/activity/167586",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -5698,6 +6575,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "187203",
+   "title": "[시사경제 연합동아리] The First에서 32기 신입 회원을 모집합니다!",
+   "org": "The First",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2024-06-25",
+   "close": "2024-07-07",
+   "url": "https://linkareer.com/activity/187203",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "187819",
    "title": "[미래에셋증권] 2024년 글로벌 인재(신입) 채용",
    "org": "미래에셋증권",
@@ -6010,6 +6900,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "194338",
+   "title": "[위닝펀드]  대학생연합 주식경제동아리 위닝펀드에서 16-2기 신입회원을 모집합니다! (~8/23)",
+   "org": "위닝펀드",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2024-08-05",
+   "close": "2024-08-23",
+   "url": "https://linkareer.com/activity/194338",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "195970",
    "title": "[메리츠증권] 리서치센터 RA 채용공고",
    "org": "메리츠증권",
@@ -6058,6 +6961,32 @@
    "start": "2024-08-02",
    "close": "2024-08-28",
    "url": "https://linkareer.com/activity/193858",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "193817",
+   "title": "대학생연합 가치투자동아리 SURI 28기 모집(~8/29)",
+   "org": "대학생연합 가치투자동아리 SURI",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2024-08-01",
+   "close": "2024-08-29",
+   "url": "https://linkareer.com/activity/193817",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "176224",
+   "title": "제8회 금융보안원 논문 공모전",
+   "org": "금융보안원, 금융정보보호협의회, 금융보안포럼",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2024-04-01",
+   "close": "2024-08-31",
+   "url": "https://linkareer.com/activity/176224",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -6231,6 +7160,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "203979",
+   "title": "제19회 경향금융교육대상",
+   "org": "금융감독원",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2024-10-16",
+   "close": "2024-10-31",
+   "url": "https://linkareer.com/activity/203979",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "206456",
    "title": "[유안타증권] 결제업무 경력/신입직원 채용",
    "org": "유안타증권",
@@ -6305,6 +7247,19 @@
    "start": "2024-10-23",
    "close": "2024-11-06",
    "url": "https://linkareer.com/activity/206006",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "205733",
+   "title": "[인턴] 금융투자 매도 리포트 리서치",
+   "org": "주식회사 코어16",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2024-10-25",
+   "close": "2024-11-08",
+   "url": "https://linkareer.com/activity/205733",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -6556,6 +7511,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "215663",
+   "title": "[시사경제 연합동아리] The First에서 33기 신입 회원을 모집합니다!",
+   "org": "The First",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2024-12-23",
+   "close": "2025-01-05",
+   "url": "https://linkareer.com/activity/215663",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "215837",
    "title": "[DGB금융그룹 DGB사회공헌재단] 제14기 iM대학생봉사단 모집",
    "org": "DGB사회공헌재단",
@@ -6578,6 +7546,19 @@
    "start": "2024-12-26",
    "close": "2025-01-09",
    "url": "https://linkareer.com/activity/213095",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "209114",
+   "title": "[인턴] M&A 마케팅 디지털 전략 마케터(채용전환형)",
+   "org": "모멘스투자자문",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2024-11-13",
+   "close": "2025-01-10",
+   "url": "https://linkareer.com/activity/209114",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -6643,6 +7624,19 @@
    "start": "2024-12-28",
    "close": "2025-01-15",
    "url": "https://linkareer.com/activity/216367",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "212480",
+   "title": "[고위드] 사업 핀테크 사업 운영 인턴 (채용연계형)",
+   "org": "고위드",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2024-10-18",
+   "close": "2025-01-16",
+   "url": "https://linkareer.com/activity/212480",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -7271,6 +8265,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "227253",
+   "title": "전국투자자교육협의회 창립 20주년 기념 금융투자수기 공모전",
+   "org": "전국투자자교육협의회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2025-03-04",
+   "close": "2025-04-04",
+   "url": "https://linkareer.com/activity/227253",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "231387",
    "title": "[KB증권] TAX솔루션부 경력직(변호사) 채용",
    "org": "KB증권",
@@ -7488,6 +8495,19 @@
    "start": "2025-03-31",
    "close": "2025-04-25",
    "url": "https://linkareer.com/activity/233888",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "236724",
+   "title": "[유진자산운용] 주식운용1팀 인턴 채용",
+   "org": "유진자산운용",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2025-04-16",
+   "close": "2025-04-25",
+   "url": "https://linkareer.com/activity/236724",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -8116,6 +9136,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "221575",
+   "title": "[경제연합동아리] ✨이코르(ECOLLE)✨에서 21기 신입회원을 모집합니다!(~2/7)",
+   "org": "이코르",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2025-01-26",
+   "close": "2025-07-06",
+   "url": "https://linkareer.com/activity/221575",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "234572",
    "title": "[메리츠증권] 소프트웨어융합 전공 IT개발직 (신입) 채용",
    "org": "메리츠증권",
@@ -8272,6 +9305,32 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "251224",
+   "title": "[2025 SUMMER] 대학생금융투자연합동아리 UFIC 22기 모집 (~7/15)",
+   "org": "UFIC",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2025-06-25",
+   "close": "2025-07-15",
+   "url": "https://linkareer.com/activity/251224",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "252285",
+   "title": "[시사경제 연합동아리] The First에서 34기 신입 회원을 모집합니다!",
+   "org": "The First",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2025-07-02",
+   "close": "2025-07-15",
+   "url": "https://linkareer.com/activity/252285",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "252392",
    "title": "[유안타증권] FICC운용팀 신입 업무직원 채용 (~07/15)",
    "org": "유안타증권",
@@ -8402,6 +9461,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "253315",
+   "title": "주식 친목 연합 동아리 FAANG 11기 모집",
+   "org": "FAANG 11기",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2025-07-06",
+   "close": "2025-08-03",
+   "url": "https://linkareer.com/activity/253315",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "259080",
    "title": "[미래에셋증권] WM 인재 채용 (자산관리/고객지원)",
    "org": "미래에셋증권",
@@ -8428,6 +9500,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "258050",
+   "title": "[경제연합동아리] ✨이코르✨에서 22기 부원을 모집합니다! :)",
+   "org": "경제연합동아리 이코르",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2025-07-27",
+   "close": "2025-08-08",
+   "url": "https://linkareer.com/activity/258050",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "258845",
    "title": "[메리츠증권] Global상품팀 채용공고 (신입/경력)",
    "org": "메리츠증권",
@@ -8437,6 +9522,19 @@
    "start": "2025-07-29",
    "close": "2025-08-08",
    "url": "https://linkareer.com/activity/258845",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "256586",
+   "title": "[FKI 한국경제인협회] 대학생연합 경제·경영동아리 EIC 45기를 모집합니다.",
+   "org": "한국경제인협회 후원 대학생 연합 경제경영동아리 EIC 45기",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2025-07-21",
+   "close": "2025-08-09",
+   "url": "https://linkareer.com/activity/256586",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -8779,6 +9877,32 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "259384",
+   "title": "[한국투자공사] 국부펀드 KIC, 논문 공모전",
+   "org": "한국투자공사",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2025-07-28",
+   "close": "2025-09-26",
+   "url": "https://linkareer.com/activity/259384",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "271564",
+   "title": "[EY한영] 금융컨설팅부문 Digital Risk팀 컨설팅 인턴 채용",
+   "org": "EY한영",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2025-09-23",
+   "close": "2025-09-28",
+   "url": "https://linkareer.com/activity/271564",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "270457",
    "title": "[메리츠증권] Global상품팀 채용공고(신입/경력)",
    "org": "메리츠증권",
@@ -8840,6 +9964,19 @@
    "start": "2025-09-17",
    "close": "2025-10-03",
    "url": "https://linkareer.com/activity/270108",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "250727",
+   "title": "제 23회 한국경제신문 경제논문 공모전",
+   "org": "한국경제신문, 한국경제학회",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2025-06-16",
+   "close": "2025-10-13",
+   "url": "https://linkareer.com/activity/250727",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -9000,6 +10137,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "267209",
+   "title": "[경향신문] 제20회 경향금융교육대상 공모",
+   "org": "경향신문사",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2025-09-04",
+   "close": "2025-10-31",
+   "url": "https://linkareer.com/activity/267209",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "274690",
    "title": "[신한투자증권] 리서치본부 RA 공개채용",
    "org": "신한투자증권",
@@ -9035,6 +10185,19 @@
    "start": "2025-11-04",
    "close": "2025-11-09",
    "url": "https://linkareer.com/activity/279854",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "278705",
+   "title": "경계선 지능 청소년의 내일을 바꾸는 실생활 경제 교육 멘토 모집",
+   "org": "로움",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2025-10-27",
+   "close": "2025-11-09",
+   "url": "https://linkareer.com/activity/278705",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -9286,6 +10449,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "285833",
+   "title": "[2026 BDA 부트캠프 BOOSTMAP & FinDA 금융데이터 분석] 데이터 분석에 관심 있는 대학생 필독!",
+   "org": "비디에이(BDA)",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2025-12-01",
+   "close": "2025-12-19",
+   "url": "https://linkareer.com/activity/285833",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "287492",
    "title": "[유안타증권] Retail고객관리팀 신입/경력직원 채용",
    "org": "유안타증권",
@@ -9416,6 +10592,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "290384",
+   "title": "[시사경제연합동아리] The First에서 35기 신입부원을 모집합니다!",
+   "org": "더퍼스트",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2025-12-24",
+   "close": "2026-01-06",
+   "url": "https://linkareer.com/activity/290384",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "289843",
    "title": "제44기 신한은행 대학생 홍보대사 모집",
    "org": "(주)신한은행",
@@ -9438,6 +10627,19 @@
    "start": "2026-01-02",
    "close": "2026-01-08",
    "url": "https://linkareer.com/activity/293404",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "291676",
+   "title": "[2026 WINTER] 대학생금융투자연합동아리 UFIC 23기 모집 (~1/11)",
+   "org": "UFIC",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2025-12-30",
+   "close": "2026-01-11",
+   "url": "https://linkareer.com/activity/291676",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -9663,6 +10865,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "281017",
+   "title": "제16회 DB보험금융공모전(DB IFC) 참가신청",
+   "org": "DB김준기문화재단",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2025-11-10",
+   "close": "2026-01-27",
+   "url": "https://linkareer.com/activity/281017",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "296317",
    "title": "[삼성증권] 2026년 사무지원직 4급 정규직 채용",
    "org": "삼성증권",
@@ -9728,6 +10943,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "297238",
+   "title": "[경제연합동아리] 이코르(ECOLLE)에서 23기 신입회원을 모집합니다!(~2/1(일))",
+   "org": "경제연합동아리 이코르",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-01-20",
+   "close": "2026-02-01",
+   "url": "https://linkareer.com/activity/297238",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "298165",
    "title": "[신한투자증권] 대학생 체험형 인턴사원 공개채용_AI솔루션부",
    "org": "신한투자증권",
@@ -9763,6 +10991,19 @@
    "start": "2026-02-02",
    "close": "2026-02-08",
    "url": "https://linkareer.com/activity/298646",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "294993",
+   "title": "총 상금10,000달러, 홍콩 금융 투어까지, 대학생 크립토 데모 트레이딩 대회 참여자를 모집합니다.",
+   "org": "TDT",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2026-01-14",
+   "close": "2026-02-08",
+   "url": "https://linkareer.com/activity/294993",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -9975,6 +11216,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "299324",
+   "title": "제16회 DB보험금융공모전(DB IFC) 참가신청",
+   "org": "DB김준기문화재단",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2026-02-01",
+   "close": "2026-02-27",
+   "url": "https://linkareer.com/activity/299324",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "299325",
    "title": "[미래에셋 금융서비스] 금용문 클라쓰 4기 모집합니다.",
    "org": "미래에셋금융서비스주식회사",
@@ -9984,6 +11238,19 @@
    "start": "2026-02-01",
    "close": "2026-02-28",
    "url": "https://linkareer.com/activity/299325",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "173464",
+   "title": "금융 경제 IP 콘텐츠 기획&운영(인턴,신입)",
+   "org": "어스얼라이언스",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-01-13",
+   "close": "2026-02-28",
+   "url": "https://linkareer.com/activity/173464",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -11080,6 +12347,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "297661",
+   "title": "경제 공모전 연합동아리 FINANCIAL (파이낸셜)",
+   "org": "FINANCIAL",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-01-26",
+   "close": "2026-04-26",
+   "url": "https://linkareer.com/activity/297661",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "315895",
    "title": "[하나증권] WM기획실 경력직 채용",
    "org": "하나증권",
@@ -11691,6 +12971,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "324683",
+   "title": "[EY한영] 금융컨설팅부문 Digital Risk팀 컨설팅 인턴",
+   "org": "EY한영",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-05-28",
+   "close": "2026-06-04",
+   "url": "https://linkareer.com/activity/324683",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "324968",
    "title": "[유안타증권] 리서치센터 체험형 인턴 채용 (~06/04)",
    "org": "유안타증권",
@@ -11821,6 +13114,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "325387",
+   "title": "[BNK자산운용] 주식운용본부 인턴 채용",
+   "org": "BNK자산운용",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-05-29",
+   "close": "2026-06-14",
+   "url": "https://linkareer.com/activity/325387",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "324289",
    "title": "[서민금융진흥원] KINFA 상생유스 금융교육 봉사단 1기 모집",
    "org": "(주)엘리트코리아",
@@ -11921,6 +13227,19 @@
    "start": "2026-06-11",
    "close": "2026-06-21",
    "url": "https://linkareer.com/activity/328413",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "326779",
+   "title": "2026년 경기동부 브랜드 대표상점 발굴 및 로컬큐레이터 2기 모집",
+   "org": "대한무역투자진흥공사",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2026-05-26",
+   "close": "2026-06-22",
+   "url": "https://linkareer.com/activity/326779",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -12146,6 +13465,45 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "331440",
+   "title": "[\"콘텐츠 부서 추가모집\"]\"방학 때 할 거 못찾아서 심심한사람?\" 금융 x 미디어 대학생 연합 동아리 FOMO의 창립 멤버를 모집합니다!",
+   "org": "FOMO",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-06-27",
+   "close": "2026-07-05",
+   "url": "https://linkareer.com/activity/331440",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "332252",
+   "title": "[The First 더퍼스트] 시사경제 연합동아리 더퍼스트에서 신입회원을 모집합니다!",
+   "org": "The First",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-06-22",
+   "close": "2026-07-05",
+   "url": "https://linkareer.com/activity/332252",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "330330",
+   "title": "[The First 더퍼스트] 시사경제 연합동아리 더퍼스트에서 신입회원을 모집합니다!",
+   "org": "The First",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-06-22",
+   "close": "2026-07-05",
+   "url": "https://linkareer.com/activity/330330",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "325605",
    "title": "제45기 신한은행 대학생 홍보대사 모집",
    "org": "(주)신한은행",
@@ -12237,6 +13595,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "317912",
+   "title": "[경제 연합동아리 모집] 〈ECONNECT〉 2기 부원 모집",
+   "org": "[경제 연합동아리 모집] 〈ECONNECT〉 2기 부원 모집",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-04-10",
+   "close": "2026-07-09",
+   "url": "https://linkareer.com/activity/317912",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "332147",
    "title": "[코리아에셋투자증권] AI본부(해외대체투자) 신입사원 모집(전환형 인턴)",
    "org": "코리아에셋투자증권",
@@ -12324,6 +13695,19 @@
    "start": "2026-07-03",
    "close": "2026-07-12",
    "url": "https://linkareer.com/activity/333034",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "330830",
+   "title": "[2026 SUMMER] 대학생금융투자연합동아리 UFIC 24기 모집 (~7/13)",
+   "org": "UFIC",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-06-24",
+   "close": "2026-07-13",
+   "url": "https://linkareer.com/activity/330830",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -12484,6 +13868,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "333640",
+   "title": "AI·데이터 활용 금융 아이디어 공모전 참가자 모집",
+   "org": "비디에이(BDA)",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2026-07-06",
+   "close": "2026-07-17",
+   "url": "https://linkareer.com/activity/333640",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "333479",
    "title": "한화생명금융서비스 WM컨설팅지사 [금융영업캠퍼스 2기]",
    "org": "한화금융서비스",
@@ -12493,6 +13890,19 @@
    "start": "2026-07-06",
    "close": "2026-07-17",
    "url": "https://linkareer.com/activity/333479",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "331505",
+   "title": "<~7/18> 대학생 연합 가치투자학회 'BuySignal'에서 13-2기 학회원을 모집합니다!",
+   "org": "바이시그널",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-06-28",
+   "close": "2026-07-18",
+   "url": "https://linkareer.com/activity/331505",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -12870,6 +14280,19 @@
    "start": "2026-07-27",
    "close": "2026-08-07",
    "url": "https://linkareer.com/activity/338226",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "339541",
+   "title": "KVIC 로컬 크리에이터 크루 '로.크.크' 모집",
+   "org": "한국벤처투자",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2026-07-22",
+   "close": "2026-08-09",
+   "url": "https://linkareer.com/activity/339541",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -13407,6 +14830,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "346298",
+   "title": "[EY한영] 금융컨설팅본부 금융 플랫폼 기획 인턴",
+   "org": "EY한영",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-08-28",
+   "close": "2026-09-02",
+   "url": "https://linkareer.com/activity/346298",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "344417",
    "title": "[유안타증권] 지점 업무직원(파견전문직) 경력직원 채용",
    "org": "유안타증권",
@@ -13823,6 +15259,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "352091",
+   "title": "[NH선물] REST API Pioneer 1기 모집 | 금융·데이터·개발 프로젝트",
+   "org": "엔에이치선물 주식회사",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2026-09-21",
+   "close": "2026-09-30",
+   "url": "https://linkareer.com/activity/352091",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "349125",
    "title": "[메리츠증권] AI트레이딩팀 Business Developer 채용",
    "org": "메리츠증권",
@@ -13975,6 +15424,19 @@
    "start": "2026-07-10",
    "close": "2026-10-08",
    "url": "https://linkareer.com/activity/334650",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "334851",
+   "title": "[경제 연합동아리 모집] 〈ECONNECT〉 3기 부원 모집",
+   "org": "[경제 연합동아리 모집] 〈ECONNECT〉 2기 부원 모집",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-07-11",
+   "close": "2026-10-09",
+   "url": "https://linkareer.com/activity/334851",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -14226,6 +15688,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "338379",
+   "title": "금융의 흐름을 배우다, Current 대학생 연합 금융시사 동아리 6기 신규부원을 모집합니다!",
+   "org": "Current",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-07-27",
+   "close": "2026-10-25",
+   "url": "https://linkareer.com/activity/338379",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "357051",
    "title": "2026년 한화생명금융서비스 WM컨설팅지사 [금융영업캠퍼스 4기] 대외활동",
    "org": "한화금융서비스",
@@ -14378,6 +15853,19 @@
    "start": "2026-10-21",
    "close": "2026-10-31",
    "url": "https://linkareer.com/activity/358680",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "354474",
+   "title": "제21회 경향금융교육대상 공모",
+   "org": "경향신문",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2026-09-01",
+   "close": "2026-10-31",
+   "url": "https://linkareer.com/activity/354474",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
@@ -14625,6 +16113,19 @@
    "start": "2026-11-11",
    "close": "2026-11-16",
    "url": "https://linkareer.com/activity/363759",
+   "source": "링커리어",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "343485",
+   "title": "[밸류업(Value-Up)] 금융&투자 대학생 연합 동아리 부원 모집",
+   "org": "[밸류업(Value-Up)] 금융&투자 대학생 연합 동아리",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-08-18",
+   "close": "2026-11-16",
+   "url": "https://linkareer.com/activity/343485",
    "source": "링커리어",
    "first_seen": "2026-12-11"
   },
