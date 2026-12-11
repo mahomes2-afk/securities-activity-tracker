@@ -46,6 +46,9 @@
   .item a.title:hover { color: var(--accent); }
   .meta { color: var(--muted); font-size: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
   .tag { background: var(--accent-soft); color: var(--accent); border-radius: 6px; padding: 1px 7px; font-size: 11px; font-weight: 600; }
+  .tag.pb { background: #fdf3d8; color: #8a5a00; }
+  @media (prefers-color-scheme: dark) { .tag.pb { background: #3a2f12; color: #f2c55c; } }
+  .tag.cert { background: var(--ok-soft); color: var(--ok); }
   .tag.new { background: transparent; color: var(--new); border: 1px solid var(--new); }
   .dday { text-align: right; font-weight: 700; font-size: 14px; white-space: nowrap; }
   .dday.urgent { color: var(--urgent); }
@@ -92,7 +95,7 @@
 const STATUS = ["", "관심", "지원 예정", "지원 완료", "서류 합격", "최종 합격", "불합격"];
 const store = JSON.parse(localStorage.getItem("myStatus") || "{}");
 const saveStore = () => localStorage.setItem("myStatus", JSON.stringify(store));
-const CATS = ["전체", "증권사 인턴", "증권사 채용", "증권사 대외활동", "금융 인턴", "금융 대외활동", "연합학회"];
+const CATS = ["전체", "PB·WM", "증권사 인턴", "증권사 채용", "증권사 대외활동", "금융 교육", "금융 인턴", "금융 대외활동", "연합학회"];
 let cat = "전체", view = null, data = { postings: [] }, clubs = [];
 
 // 증권사 채용 시즌 (일반적인 경향, 공고가 뜨면 '모집 중'으로 보임)
@@ -115,7 +118,7 @@ function card(p) {
   return `<div class="item ${closed ? "past" : ""}">
     <div>
       <a class="title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
-      <div class="meta"><span class="tag">${esc(p.category)}</span>${isNew ? '<span class="tag new">NEW</span>' : ""}
+      <div class="meta"><span class="tag">${esc(p.category)}</span>${p.pb ? '<span class="tag pb">PB·WM</span>' : ""}${p.cert ? '<span class="tag cert">수료증</span>' : ""}${isNew ? '<span class="tag new">NEW</span>' : ""}
         <span>${esc(p.org)}</span>${p.close ? `<span>· ~${p.close.slice(5).replace("-", "/")}</span>` : ""}</div>
     </div>
     <div class="right">
@@ -136,17 +139,17 @@ function soonCard(x) {
 
 function render() {
   const q = document.getElementById("q").value.trim().toLowerCase();
-  const match = p => (cat === "전체" || p.category === cat) &&
+  const match = p => (cat === "전체" || p.category === cat || (cat === "PB·WM" && p.pb)) &&
     (!q || `${p.title} ${p.org} ${p.category}`.toLowerCase().includes(q));
   const live = data.postings.filter(p => { const d = dday(p.close); return d === null || d >= 0; });
-  const shown = live.filter(match);
+  const shown = live.filter(match).sort((a, b) => (b.pb ? 1 : 0) - (a.pb ? 1 : 0));  // PB·WM 공고를 위로
   const urgent = shown.filter(p => { const d = dday(p.close); return d !== null && d <= 7; });
   const open = shown.filter(p => !urgent.includes(p));
   const mine = data.postings.filter(p => store[p.id] && match(p));
   const from = document.getElementById("from").value, to = document.getElementById("to").value;
   const past = data.postings.filter(p => { const d = dday(p.close); return d !== null && d < 0; })
     .filter(p => match(p) && (!from || p.close >= from) && (!to || p.close <= to))
-    .sort((a, b) => b.close.localeCompare(a.close));
+    .sort((a, b) => (b.pb ? 1 : 0) - (a.pb ? 1 : 0) || b.close.localeCompare(a.close));
 
   // 곧 모집 예정: 지금 모집 중이 아닌 연합학회 + 증권사 시즌, 앞으로 3개월 안
   const m = today.getMonth() + 1;
@@ -161,7 +164,7 @@ function render() {
       soon.push({ title: `${c.name} · ${c.full_name}`, tag: "연합학회", note: `${c.field} · ${c.note}`, link: c.link, when: next === 0 ? "이번 달" : `${((m - 1 + next) % 12) + 1}월`, order: next });
     });
   }
-  if (cat === "전체" || cat.startsWith("증권사")) {
+  if (cat === "전체" || cat === "PB·WM" || cat.startsWith("증권사")) {
     FIRM_SEASONS.forEach(s => {
       const next = s.months.map(ahead).filter(a => a <= 3).sort((a, b) => a - b)[0];
       if (next === undefined) return;

@@ -34,6 +34,18 @@ def is_finance(text):
     return False
 
 
+MAX_DETAIL_FETCH = 150  # 한 번 실행에서 수료증 확인을 위해 여는 상세 페이지 수 상한
+
+
+def is_edu_candidate(a):
+    title = a.get("title") or ""
+    return int(a.get("activityTypeID") or 0) in (1, 4) and any(k in title for k in config.EDU_KEYWORDS)
+
+
+def is_pb(text):
+    return any(k in text for k in config.PB_KEYWORDS)
+
+
 def classify(a):
     """반환: (카테고리, 회사) 또는 None(관심 밖)."""
     title, org = a.get("title") or "", a.get("organizationName") or ""
@@ -77,6 +89,12 @@ def main():
                     raw.setdefault(a["id"], a)
         except Exception as e:
             errors.append(f"search '{q}': {e}")
+    for q in config.EDU_SEARCH_QUERIES:
+        try:
+            for a in linkareer.search(q):
+                raw[a["id"]] = a
+        except Exception as e:
+            errors.append(f"search '{q}': {e}")
     for tid in (2, 5):
         try:
             for a in linkareer.list_type(tid):
@@ -85,12 +103,24 @@ def main():
             errors.append(f"list type {tid}: {e}")
 
     merged = dict(prev)
+    fetched = 0
     for aid, a in raw.items():
         c = classify(a)
         if not c:
             merged.pop(aid, None)
             continue
         cat, firm = c
+        # 금융 교육: 수료증을 주는지 상세 내용에서 확인 (한 번 확인한 결과는 저장해 두고 재사용)
+        cert = prev.get(aid, {}).get("cert")
+        if cert is None and is_edu_candidate(a) and fetched < MAX_DETAIL_FETCH:
+            try:
+                text = linkareer.detail_text(aid)
+                cert = any(k in text for k in config.CERT_KEYWORDS)
+                fetched += 1
+            except Exception as e:
+                errors.append(f"detail {aid}: {e}")
+        if cert and is_edu_candidate(a):
+            cat = "금융 교육"
         merged[aid] = {
             "id": aid,
             "title": a.get("title"),
@@ -103,6 +133,8 @@ def main():
             "url": f"https://linkareer.com/activity/{aid}",
             "source": "링커리어",
             "first_seen": prev.get(aid, {}).get("first_seen", today),
+            "cert": cert,
+            "pb": is_pb(f"{a.get('organizationName') or ''} {a.get('title') or ''}"),
         }
 
     # 마감된 공고도 지우지 않고 모두 보관한다
@@ -119,6 +151,7 @@ def main():
     CLUBS_OUT.write_text(CLUBS_IN.read_text(encoding="utf-8"), encoding="utf-8")
 
     new = [p for p in postings if p["id"] not in prev and (not p["close"] or p["close"] >= today)]
+    print(f"detail_fetched={fetched}")
     print(f"raw={len(raw)} kept={len(postings)} new={len(new)} errors={len(errors)}")
     for e in errors:
         print("ERROR", e)

@@ -67,3 +67,11 @@ def list_type(type_id, pages=4):
             break
         time.sleep(0.5)
     return out
+
+
+DETAIL_Q = 'query($id: ID!) { activity(id: $id) { id detailText { text } } }'
+
+
+def detail_text(aid):
+    data = _post(DETAIL_Q, {"id": str(aid)})["activity"] or {}
+    return ((data.get("detailText") or {}).get("text")) or ""
