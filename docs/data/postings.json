@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 13:35",
+ "updated_at": "2026-12-11 15:26",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19555,6 +19555,21 @@
    "pb": false
   },
   {
+   "id": "370545",
+   "title": "NH농협은행 대학생 봉사단 N돌핀 15기 모집",
+   "org": "농협은행 주식회사",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2026-12-14",
+   "close": "2027-01-03",
+   "url": "https://linkareer.com/activity/370545",
+   "source": "링커리어",
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
    "id": "368115",
    "title": "[미래에셋 금융서비스] 금용문 클라쓰 6기 모집합니다.",
    "org": "미래에셋금융서비스주식회사",
@@ -19684,6 +19699,21 @@
    "start": "2026-12-09",
    "close": "2027-03-09",
    "url": "https://linkareer.com/activity/370266",
+   "source": "링커리어",
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "370705",
+   "title": "[VIBIT] 비전공자도 함께하는 바이브코딩 연합동아리",
+   "org": "VIBIT",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-12-11",
+   "close": "2027-03-11",
+   "url": "https://linkareer.com/activity/370705",
    "source": "링커리어",
    "first_seen": "2026-12-11",
    "cert": null,
