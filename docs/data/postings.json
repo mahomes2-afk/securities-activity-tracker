@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 12:14",
+ "updated_at": "2026-12-11 12:21",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -7,15 +7,7 @@
   "미래에셋증권": "https://career.miraeasset.com/",
   "한국투자증권": "https://recruit.truefriend.com/"
  },
- "errors": [
-  "search 'PB 인턴': ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "search '증권사 인턴': ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "search '자산관리': ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "list type 2: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "detail 117088: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "detail 14261: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "detail 289963: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
- ],
+ "errors": [],
  "postings": [
   {
    "id": "625",
@@ -373,7 +365,9 @@
    "close": "2017-08-13",
    "url": "https://linkareer.com/activity/8138",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "8314",
@@ -446,7 +440,9 @@
    "close": "2017-09-15",
    "url": "https://linkareer.com/activity/9013",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "9027",
@@ -474,7 +470,9 @@
    "close": "2017-09-21",
    "url": "https://linkareer.com/activity/9015",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "9067",
@@ -547,7 +545,9 @@
    "close": "2017-11-12",
    "url": "https://linkareer.com/activity/9849",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "10654",
@@ -740,7 +740,9 @@
    "close": "2018-05-04",
    "url": "https://linkareer.com/activity/14269",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "14359",
@@ -784,7 +786,7 @@
    "url": "https://linkareer.com/activity/14261",
    "source": "링커리어",
    "first_seen": "2026-12-11",
-   "cert": null,
+   "cert": false,
    "pb": false
   },
   {
@@ -798,7 +800,9 @@
    "close": "2018-06-13",
    "url": "https://linkareer.com/activity/14876",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "14463",
@@ -1581,6 +1585,21 @@
    "pb": false
   },
   {
+   "id": "33782",
+   "title": " 2020 신입사원 채용",
+   "org": "신한금융투자",
+   "firm": "신한투자증권",
+   "category": "증권사 인턴",
+   "type": "채용",
+   "start": "2020-02-20",
+   "close": "2020-03-01",
+   "url": "https://linkareer.com/activity/33782",
+   "source": "링커리어",
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
    "id": "32953",
    "title": "대학생연합 주식경제동아리 위닝펀드 12기 모집",
    "org": "위닝펀드",
@@ -1636,7 +1655,9 @@
    "close": "2020-04-03",
    "url": "https://linkareer.com/activity/35828",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "35722",
@@ -1649,7 +1670,9 @@
    "close": "2020-04-12",
    "url": "https://linkareer.com/activity/35722",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "36694",
@@ -1677,7 +1700,9 @@
    "close": "2020-04-22",
    "url": "https://linkareer.com/activity/36975",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "36619",
@@ -1885,7 +1910,9 @@
    "close": "2020-08-26",
    "url": "https://linkareer.com/activity/44799",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "45506",
@@ -2318,7 +2345,9 @@
    "close": "2021-03-24",
    "url": "https://linkareer.com/activity/57457",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "57472",
@@ -2496,7 +2525,9 @@
    "close": "2021-05-25",
    "url": "https://linkareer.com/activity/61113",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "61524",
@@ -2674,7 +2705,9 @@
    "close": "2021-07-28",
    "url": "https://linkareer.com/activity/65266",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "66621",
@@ -2717,7 +2750,9 @@
    "close": "2021-09-08",
    "url": "https://linkareer.com/activity/68381",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "68179",
@@ -2745,7 +2780,9 @@
    "close": "2021-09-12",
    "url": "https://linkareer.com/activity/68649",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "68922",
@@ -2923,7 +2960,9 @@
    "close": "2021-11-24",
    "url": "https://linkareer.com/activity/71853",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "67811",
@@ -2935,6 +2974,21 @@
    "start": "2021-08-23",
    "close": "2021-11-25",
    "url": "https://linkareer.com/activity/67811",
+   "source": "링커리어",
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "73376",
+   "title": "2021 하반기 신입사원 채용",
+   "org": "한화투자증권",
+   "firm": "한화투자증권",
+   "category": "증권사 채용",
+   "type": "채용",
+   "start": "2021-11-22",
+   "close": "2021-12-10",
+   "url": "https://linkareer.com/activity/73376",
    "source": "링커리어",
    "first_seen": "2026-12-11",
    "cert": null,
@@ -2996,7 +3050,9 @@
    "close": "2022-01-31",
    "url": "https://linkareer.com/activity/77609",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "75777",
@@ -3009,7 +3065,9 @@
    "close": "2022-02-01",
    "url": "https://linkareer.com/activity/75777",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "77170",
@@ -3211,26 +3269,30 @@
    "title": "KH자산관리법인 실전 스펙업 프로젝트 금융 아카데미 인턴십 5기",
    "org": "KH자산관리법인",
    "firm": null,
-   "category": "금융 대외활동",
+   "category": "금융 교육",
    "type": "대외활동",
    "start": "2022-03-25",
    "close": "2022-04-14",
    "url": "https://linkareer.com/activity/82976",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": true,
+   "pb": true
   },
   {
    "id": "84388",
    "title": "KH자산관리법인 실전 스펙업 프로젝트 금융 아카데미 인턴십 5기",
    "org": "KH자산관리법인",
    "firm": null,
-   "category": "금융 대외활동",
+   "category": "금융 교육",
    "type": "대외활동",
    "start": "2022-03-25",
    "close": "2022-04-14",
    "url": "https://linkareer.com/activity/84388",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": true,
+   "pb": true
   },
   {
    "id": "84712",
@@ -3243,7 +3305,9 @@
    "close": "2022-04-19",
    "url": "https://linkareer.com/activity/84712",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "84499",
@@ -3361,7 +3425,9 @@
    "close": "2022-05-10",
    "url": "https://linkareer.com/activity/87089",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "86709",
@@ -3389,7 +3455,9 @@
    "close": "2022-05-17",
    "url": "https://linkareer.com/activity/87964",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "86227",
@@ -3462,7 +3530,9 @@
    "close": "2022-06-24",
    "url": "https://linkareer.com/activity/88813",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "92733",
@@ -3505,7 +3575,9 @@
    "close": "2022-07-08",
    "url": "https://linkareer.com/activity/93130",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "93729",
@@ -3878,7 +3950,9 @@
    "close": "2022-09-18",
    "url": "https://linkareer.com/activity/102128",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "103367",
@@ -4035,13 +4109,15 @@
    "title": "금융권 취업 직무 부트캠프 베타테스터 모집",
    "org": "WEPLAY WEWORK",
    "firm": null,
-   "category": "금융 대외활동",
+   "category": "금융 교육",
    "type": "대외활동",
    "start": "2022-09-23",
    "close": "2022-10-10",
    "url": "https://linkareer.com/activity/104668",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": true,
+   "pb": false
   },
   {
    "id": "104285",
@@ -4144,7 +4220,9 @@
    "close": "2022-10-31",
    "url": "https://linkareer.com/activity/99051",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "107873",
@@ -4337,7 +4415,9 @@
    "close": "2022-12-21",
    "url": "https://linkareer.com/activity/114726",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "114552",
@@ -4486,7 +4566,7 @@
    "url": "https://linkareer.com/activity/117088",
    "source": "링커리어",
    "first_seen": "2026-12-11",
-   "cert": null,
+   "cert": false,
    "pb": false
   },
   {
@@ -4500,7 +4580,9 @@
    "close": "2023-01-29",
    "url": "https://linkareer.com/activity/118610",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "118991",
@@ -5488,7 +5570,9 @@
    "close": "2023-07-23",
    "url": "https://linkareer.com/activity/142292",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "143354",
@@ -5785,6 +5869,21 @@
    "start": "2023-08-30",
    "close": "2023-09-04",
    "url": "https://linkareer.com/activity/149336",
+   "source": "링커리어",
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "148916",
+   "title": "[한화투자증권] 23년 하반기 한화투자증권 신입사원 채용",
+   "org": "한화투자증권",
+   "firm": "한화투자증권",
+   "category": "증권사 채용",
+   "type": "채용",
+   "start": "2023-08-28",
+   "close": "2023-09-08",
+   "url": "https://linkareer.com/activity/148916",
    "source": "링커리어",
    "first_seen": "2026-12-11",
    "cert": null,
@@ -6881,7 +6980,9 @@
    "close": "2024-03-18",
    "url": "https://linkareer.com/activity/173333",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "172937",
@@ -7554,7 +7655,9 @@
    "close": "2024-06-07",
    "url": "https://linkareer.com/activity/182701",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "182857",
@@ -9322,7 +9425,9 @@
    "close": "2025-03-06",
    "url": "https://linkareer.com/activity/227035",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "224835",
@@ -9365,7 +9470,9 @@
    "close": "2025-03-16",
    "url": "https://linkareer.com/activity/229235",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "228868",
@@ -9948,7 +10055,9 @@
    "close": "2025-04-25",
    "url": "https://linkareer.com/activity/233888",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "236724",
@@ -10066,7 +10175,9 @@
    "close": "2025-05-04",
    "url": "https://linkareer.com/activity/239639",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "239496",
@@ -10544,7 +10655,9 @@
    "close": "2025-06-22",
    "url": "https://linkareer.com/activity/248245",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "245973",
@@ -10694,6 +10807,21 @@
    "source": "링커리어",
    "first_seen": "2026-12-11",
    "cert": true,
+   "pb": false
+  },
+  {
+   "id": "250150",
+   "title": "[BNK투자증권] 2025년 채용연계형 인턴 모집",
+   "org": "BNK투자증권",
+   "firm": "BNK투자증권",
+   "category": "증권사 인턴",
+   "type": "채용",
+   "start": "2025-06-23",
+   "close": "2025-07-06",
+   "url": "https://linkareer.com/activity/250150",
+   "source": "링커리어",
+   "first_seen": "2026-12-11",
+   "cert": null,
    "pb": false
   },
   {
@@ -11217,7 +11345,9 @@
    "close": "2025-08-14",
    "url": "https://linkareer.com/activity/259053",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "260844",
@@ -11425,7 +11555,9 @@
    "close": "2025-09-09",
    "url": "https://linkareer.com/activity/266695",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "265799",
@@ -11738,7 +11870,9 @@
    "close": "2025-10-16",
    "url": "https://linkareer.com/activity/275217",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "271525",
@@ -11841,7 +11975,9 @@
    "close": "2025-10-29",
    "url": "https://linkareer.com/activity/276577",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "275311",
@@ -12334,7 +12470,9 @@
    "close": "2025-12-29",
    "url": "https://linkareer.com/activity/286755",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "289351",
@@ -12536,14 +12674,14 @@
    "title": "겨울방학 금융권 대외활동 삼성금융아카데미 모집!",
    "org": "삼성생명",
    "firm": null,
-   "category": "금융 대외활동",
+   "category": "금융 교육",
    "type": "대외활동",
    "start": "2025-12-22",
    "close": "2026-01-14",
    "url": "https://linkareer.com/activity/289963",
    "source": "링커리어",
    "first_seen": "2026-12-11",
-   "cert": null,
+   "cert": true,
    "pb": false
   },
   {
@@ -12782,7 +12920,9 @@
    "close": "2026-01-29",
    "url": "https://linkareer.com/activity/298212",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "296326",
@@ -12915,7 +13055,9 @@
    "close": "2026-02-13",
    "url": "https://linkareer.com/activity/301105",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "302283",
@@ -13273,7 +13415,9 @@
    "close": "2026-03-05",
    "url": "https://linkareer.com/activity/303572",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "303827",
@@ -13301,7 +13445,9 @@
    "close": "2026-03-05",
    "url": "https://linkareer.com/activity/300039",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "305599",
@@ -13601,7 +13747,7 @@
    "source": "링커리어",
    "first_seen": "2026-12-11",
    "cert": true,
-   "pb": false
+   "pb": true
   },
   {
    "id": "306601",
@@ -13884,7 +14030,9 @@
    "close": "2026-04-05",
    "url": "https://linkareer.com/activity/307294",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "313244",
@@ -15382,7 +15530,9 @@
    "close": "2026-06-15",
    "url": "https://linkareer.com/activity/326596",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "326355",
@@ -15425,7 +15575,9 @@
    "close": "2026-06-19",
    "url": "https://linkareer.com/activity/324743",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "328276",
@@ -15633,7 +15785,9 @@
    "close": "2026-06-29",
    "url": "https://linkareer.com/activity/327644",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "325358",
@@ -15946,7 +16100,9 @@
    "close": "2026-07-12",
    "url": "https://linkareer.com/activity/315218",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "315160",
@@ -15959,7 +16115,9 @@
    "close": "2026-07-12",
    "url": "https://linkareer.com/activity/315160",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "330375",
@@ -17112,7 +17270,9 @@
    "close": "2026-08-23",
    "url": "https://linkareer.com/activity/344212",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": false,
+   "pb": false
   },
   {
    "id": "342995",
@@ -17380,7 +17540,9 @@
    "close": "2026-09-09",
    "url": "https://linkareer.com/activity/327655",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "345283",
@@ -17528,7 +17690,9 @@
    "close": "2026-09-15",
    "url": "https://linkareer.com/activity/347614",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "348949",
@@ -17556,7 +17720,9 @@
    "close": "2026-09-16",
    "url": "https://linkareer.com/activity/349503",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "340717",
@@ -18004,7 +18170,9 @@
    "close": "2026-10-11",
    "url": "https://linkareer.com/activity/353761",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "353771",
@@ -18167,7 +18335,9 @@
    "close": "2026-10-16",
    "url": "https://linkareer.com/activity/354620",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "355333",
@@ -18270,7 +18440,9 @@
    "close": "2026-10-25",
    "url": "https://linkareer.com/activity/338117",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "338379",
@@ -18673,7 +18845,9 @@
    "close": "2026-11-13",
    "url": "https://linkareer.com/activity/361860",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "363543",
@@ -18686,7 +18860,9 @@
    "close": "2026-11-15",
    "url": "https://linkareer.com/activity/363543",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "361650",
@@ -18714,7 +18890,9 @@
    "close": "2026-11-15",
    "url": "https://linkareer.com/activity/359937",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "361250",
@@ -18757,7 +18935,9 @@
    "close": "2026-11-16",
    "url": "https://linkareer.com/activity/363759",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "343485",
@@ -18815,7 +18995,9 @@
    "close": "2026-11-16",
    "url": "https://linkareer.com/activity/351221",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "363376",
@@ -19338,7 +19520,9 @@
    "close": "2026-12-29",
    "url": "https://linkareer.com/activity/370288",
    "source": "링커리어",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": true
   },
   {
    "id": "368318",
