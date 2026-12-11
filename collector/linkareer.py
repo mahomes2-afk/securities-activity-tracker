@@ -33,8 +33,12 @@ def _post(query, variables, tries=5):
     """요청 사이에 쉬고, 요청이 너무 많다는 응답(RATE_LIMITED)이면 기다렸다 다시 시도한다."""
     for attempt in range(tries):
         time.sleep(1.5)
-        r = requests.post(API, headers=HEADERS, json={"query": query, "variables": variables}, timeout=30)
-        body = r.json()
+        try:
+            r = requests.post(API, headers=HEADERS, json={"query": query, "variables": variables}, timeout=30)
+            body = r.json()
+        except (requests.ConnectionError, requests.Timeout, ValueError):
+            time.sleep(10 * (attempt + 1))  # 연결이 끊기면 잠시 쉬고 다시 시도
+            continue
         errs = body.get("errors") or []
         if any((e.get("extensions") or {}).get("code") == "RATE_LIMITED" for e in errs):
             time.sleep(20 * (attempt + 1))
@@ -42,7 +46,7 @@ def _post(query, variables, tries=5):
         if errs:
             raise RuntimeError(f"linkareer graphql error: {errs[:2]}")
         return body["data"]
-    raise RuntimeError("linkareer graphql error: rate limited after retries")
+    raise RuntimeError("linkareer: failed after retries (rate limit or connection)")
 
 
 def search(q, pages=2, closed=False):

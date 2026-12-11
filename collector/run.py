@@ -43,7 +43,8 @@ def is_edu_candidate(a):
 
 
 def is_pb(text):
-    return any(k in text for k in config.PB_KEYWORDS)
+    text = text.upper()
+    return any(k.upper() in text for k in config.PB_KEYWORDS)
 
 
 def classify(a):
