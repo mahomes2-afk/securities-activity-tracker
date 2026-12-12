@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 20:54",
+ "updated_at": "2026-12-13 07:56",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -3036,6 +3036,21 @@
    "url": "https://linkareer.com/activity/75282",
    "source": "링커리어",
    "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "76694",
+   "title": "리스크관리, 업무개발, GAM팀 신입/경력 모집",
+   "org": "유안타증권",
+   "firm": "유안타증권",
+   "category": "증권사 채용",
+   "type": "채용",
+   "start": "2022-01-14",
+   "close": "2022-01-27",
+   "url": "https://linkareer.com/activity/76694",
+   "source": "링커리어",
+   "first_seen": "2026-12-13",
    "cert": null,
    "pb": false
   },
