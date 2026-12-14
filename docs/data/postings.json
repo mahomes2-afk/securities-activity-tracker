@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 09:58",
+ "updated_at": "2026-12-14 11:50",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19446,6 +19446,21 @@
    "url": "https://linkareer.com/activity/370215",
    "source": "링커리어",
    "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "370939",
+   "title": "[키움증권] 커뮤니티 서포터즈 5기 모집",
+   "org": "키움증권(주)",
+   "firm": "키움증권",
+   "category": "증권사 대외활동",
+   "type": "대외활동",
+   "start": "2026-12-14",
+   "close": "2026-12-20",
+   "url": "https://linkareer.com/activity/370939",
+   "source": "링커리어",
+   "first_seen": "2026-12-14",
    "cert": null,
    "pb": false
   },
