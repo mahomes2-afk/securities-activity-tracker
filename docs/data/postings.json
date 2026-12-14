@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 13:36",
+ "updated_at": "2026-12-14 15:53",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19491,6 +19491,21 @@
    "url": "https://linkareer.com/activity/369881",
    "source": "링커리어",
    "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "371047",
+   "title": "[유안타증권] 감사팀 신입/경력직원 채용",
+   "org": "유안타증권",
+   "firm": "유안타증권",
+   "category": "증권사 채용",
+   "type": "채용",
+   "start": "2026-12-11",
+   "close": "2026-12-23",
+   "url": "https://linkareer.com/activity/371047",
+   "source": "링커리어",
+   "first_seen": "2026-12-14",
    "cert": null,
    "pb": false
   },
