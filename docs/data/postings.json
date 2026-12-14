@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 20:42",
+ "updated_at": "2026-12-15 08:12",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19446,6 +19446,21 @@
    "url": "https://linkareer.com/activity/370215",
    "source": "링커리어",
    "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "371174",
+   "title": "[에이비엘생명보험] 선임계리사지원팀/계리분석팀 인턴채용",
+   "org": "에이비엘생명보험",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-14",
+   "close": "2026-12-20",
+   "url": "https://linkareer.com/activity/371174",
+   "source": "링커리어",
+   "first_seen": "2026-12-15",
    "cert": null,
    "pb": false
   },
