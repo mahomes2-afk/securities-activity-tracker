@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 14:25",
+ "updated_at": "2026-12-15 16:28",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19570,6 +19570,21 @@
    "pb": false
   },
   {
+   "id": "371238",
+   "title": "[스터디라이브] 대학생 병행 가능 글로벌 앱 숏폼 광고 영상 제작 (주 15시간 · 4대보험 · 대표이사 추천서)",
+   "org": "주식회사 스터디라이브",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-15",
+   "close": "2026-12-29",
+   "url": "https://linkareer.com/activity/371238",
+   "source": "링커리어",
+   "first_seen": "2026-12-15",
+   "cert": null,
+   "pb": false
+  },
+  {
    "id": "370288",
    "title": "‘코로나 피해 소상공인 특별채무조정 프로그램’ 명칭 공모전",
    "org": "캠코(한국자산관리공사)",
@@ -19776,6 +19791,21 @@
    "url": "https://linkareer.com/activity/370705",
    "source": "링커리어",
    "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "371373",
+   "title": "[VIBIT] 비전공자도 함께하는 바이브코딩 연합동아리!!!",
+   "org": "바이빗",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-12-15",
+   "close": "2027-03-15",
+   "url": "https://linkareer.com/activity/371373",
+   "source": "링커리어",
+   "first_seen": "2026-12-15",
    "cert": null,
    "pb": false
   }
