@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 20:25",
+ "updated_at": "2026-12-16 08:06",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19493,6 +19493,21 @@
    "first_seen": "2026-12-11",
    "cert": true,
    "pb": true
+  },
+  {
+   "id": "371483",
+   "title": "[EY한영] 금융감사부문 보험계리직군 인턴",
+   "org": "EY한영",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-15",
+   "close": "2026-12-21",
+   "url": "https://linkareer.com/activity/371483",
+   "source": "링커리어",
+   "first_seen": "2026-12-16",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "369881",
