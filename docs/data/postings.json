@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 16:45",
+ "updated_at": "2026-12-16 17:41",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19851,6 +19851,21 @@
    "url": "https://linkareer.com/activity/371373",
    "source": "링커리어",
    "first_seen": "2026-12-15",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "371676",
+   "title": "[영국] 금융.경제.회계 해외인턴 긴급충원",
+   "org": "문화체험본부",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-16",
+   "close": "2027-09-30",
+   "url": "https://linkareer.com/activity/371676",
+   "source": "링커리어",
+   "first_seen": "2026-12-16",
    "cert": null,
    "pb": false
   }
