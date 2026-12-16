@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 20:32",
+ "updated_at": "2026-12-17 07:26",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19585,6 +19585,21 @@
    "pb": false
   },
   {
+   "id": "371748",
+   "title": "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+   "org": "한화투자증권",
+   "firm": "한화투자증권",
+   "category": "증권사 인턴",
+   "type": "채용",
+   "start": "2026-12-15",
+   "close": "2026-12-28",
+   "url": "https://linkareer.com/activity/371748",
+   "source": "링커리어",
+   "first_seen": "2026-12-17",
+   "cert": null,
+   "pb": false
+  },
+  {
    "id": "371238",
    "title": "[스터디라이브] 대학생 병행 가능 글로벌 앱 숏폼 광고 영상 제작 (주 15시간 · 4대보험 · 대표이사 추천서)",
    "org": "주식회사 스터디라이브",
@@ -19627,6 +19642,21 @@
    "source": "링커리어",
    "first_seen": "2026-12-11",
    "cert": true,
+   "pb": false
+  },
+  {
+   "id": "371749",
+   "title": "[대한무역투자진흥공사] 2027년 1기 체험형 청년인턴 모집",
+   "org": "대한무역투자진흥공사",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-17",
+   "close": "2026-12-30",
+   "url": "https://linkareer.com/activity/371749",
+   "source": "링커리어",
+   "first_seen": "2026-12-17",
+   "cert": null,
    "pb": false
   },
   {
