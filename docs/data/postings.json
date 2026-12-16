@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17 07:26",
+ "updated_at": "2026-12-17 08:25",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19761,6 +19761,21 @@
    "url": "https://linkareer.com/activity/358415",
    "source": "링커리어",
    "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "371394",
+   "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
+   "org": "키움증권",
+   "firm": "키움증권",
+   "category": "증권사 대외활동",
+   "type": "공모전",
+   "start": "2026-12-17",
+   "close": "2027-01-22",
+   "url": "https://linkareer.com/activity/371394",
+   "source": "링커리어",
+   "first_seen": "2026-12-17",
    "cert": null,
    "pb": false
   },
