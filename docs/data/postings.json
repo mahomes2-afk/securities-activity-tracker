@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 15:31",
+ "updated_at": "2026-12-16 16:45",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19627,6 +19627,21 @@
    "source": "링커리어",
    "first_seen": "2026-12-11",
    "cert": true,
+   "pb": false
+  },
+  {
+   "id": "371675",
+   "title": "[유안타증권] 정보시스템팀 경력직원 채용",
+   "org": "유안타증권",
+   "firm": "유안타증권",
+   "category": "증권사 채용",
+   "type": "채용",
+   "start": "2026-12-16",
+   "close": "2026-12-30",
+   "url": "https://linkareer.com/activity/371675",
+   "source": "링커리어",
+   "first_seen": "2026-12-16",
+   "cert": null,
    "pb": false
   },
   {
