@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 08:06",
+ "updated_at": "2026-12-16 09:48",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19656,6 +19656,21 @@
    "url": "https://linkareer.com/activity/370545",
    "source": "링커리어",
    "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "371080",
+   "title": "제46기 신한은행 대학생 홍보대사 모집",
+   "org": "(주)신한은행",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2026-12-23",
+   "close": "2027-01-07",
+   "url": "https://linkareer.com/activity/371080",
+   "source": "링커리어",
+   "first_seen": "2026-12-16",
    "cert": null,
    "pb": false
   },
