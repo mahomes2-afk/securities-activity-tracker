@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17 20:24",
+ "updated_at": "2026-12-18 07:26",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -3276,6 +3276,21 @@
    "url": "https://linkareer.com/activity/83729",
    "source": "링커리어",
    "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "83311",
+   "title": "IT본부 신입 및 경력사원 채용",
+   "org": "유안타증권",
+   "firm": "유안타증권",
+   "category": "증권사 채용",
+   "type": "채용",
+   "start": "2022-03-30",
+   "close": "2022-04-13",
+   "url": "https://linkareer.com/activity/83311",
+   "source": "링커리어",
+   "first_seen": "2026-12-18",
    "cert": null,
    "pb": false
   },
