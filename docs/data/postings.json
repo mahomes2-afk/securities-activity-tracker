@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17 15:33",
+ "updated_at": "2026-12-17 16:46",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19731,6 +19731,21 @@
    "url": "https://linkareer.com/activity/368115",
    "source": "링커리어",
    "first_seen": "2026-12-11",
+   "cert": true,
+   "pb": false
+  },
+  {
+   "id": "371930",
+   "title": "지역아동센터 금융교육 나누미(봉사자) 모집 (수도권, 광주)",
+   "org": "국제청년센터",
+   "firm": null,
+   "category": "금융 교육",
+   "type": "대외활동",
+   "start": "2026-12-17",
+   "close": "2027-01-13",
+   "url": "https://linkareer.com/activity/371930",
+   "source": "링커리어",
+   "first_seen": "2026-12-17",
    "cert": true,
    "pb": false
   },
