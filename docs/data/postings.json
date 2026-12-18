@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 16:49",
+ "updated_at": "2026-12-18 17:36",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19570,6 +19570,21 @@
    "pb": false
   },
   {
+   "id": "372321",
+   "title": "[밀리커넥트] 경제·취업·자기계발 에디터 27-1기 모집",
+   "org": "밀리커넥트",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2026-12-18",
+   "close": "2026-12-25",
+   "url": "https://linkareer.com/activity/372321",
+   "source": "링커리어",
+   "first_seen": "2026-12-18",
+   "cert": null,
+   "pb": false
+  },
+  {
    "id": "370335",
    "title": "[모집] 2027 대학생 디지털홍보 크루 모집 (~12/24)",
    "org": "(사)금융과행복네트워크",
@@ -19941,6 +19956,21 @@
    "url": "https://linkareer.com/activity/371373",
    "source": "링커리어",
    "first_seen": "2026-12-15",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "372325",
+   "title": "[넥스트증권] IT Admin",
+   "org": "넥스트증권",
+   "firm": "넥스트증권",
+   "category": "증권사 채용",
+   "type": "채용",
+   "start": "2026-12-17",
+   "close": "2027-03-17",
+   "url": "https://linkareer.com/activity/372325",
+   "source": "링커리어",
+   "first_seen": "2026-12-18",
    "cert": null,
    "pb": false
   },
