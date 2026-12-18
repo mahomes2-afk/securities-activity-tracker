@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 15:28",
+ "updated_at": "2026-12-18 16:49",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19941,6 +19941,21 @@
    "url": "https://linkareer.com/activity/371373",
    "source": "링커리어",
    "first_seen": "2026-12-15",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "372272",
+   "title": "[ohora] 재무회계 체험형 인턴",
+   "org": "주식회사 글루가",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-18",
+   "close": "2027-03-18",
+   "url": "https://linkareer.com/activity/372272",
+   "source": "링커리어",
+   "first_seen": "2026-12-18",
    "cert": null,
    "pb": false
   },
