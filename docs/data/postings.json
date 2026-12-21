@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 15:51",
+ "updated_at": "2026-12-21 17:13",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19673,6 +19673,21 @@
    "first_seen": "2026-12-11",
    "cert": null,
    "pb": true
+  },
+  {
+   "id": "372616",
+   "title": "[NAVER CLOUD] 금융 클라우드 사업기획 및 B2B 마케팅 지원 (체험형 인턴)",
+   "org": "NAVER CLOUD",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-21",
+   "close": "2026-12-30",
+   "url": "https://linkareer.com/activity/372616",
+   "source": "링커리어",
+   "first_seen": "2026-12-21",
+   "cert": null,
+   "pb": false
   },
   {
    "id": "368318",
