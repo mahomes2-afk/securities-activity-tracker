@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 11:05",
+ "updated_at": "2026-12-21 12:41",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19789,6 +19789,21 @@
    "start": "2026-12-21",
    "close": "2027-01-10",
    "url": "https://linkareer.com/activity/372164",
+   "source": "링커리어",
+   "first_seen": "2026-12-21",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "372496",
+   "title": "[조선일보사] 편집국 경제섹션 위클리비즈 인턴 모집",
+   "org": "(주) 조선일보사",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-21",
+   "close": "2027-01-12",
+   "url": "https://linkareer.com/activity/372496",
    "source": "링커리어",
    "first_seen": "2026-12-21",
    "cert": null,
