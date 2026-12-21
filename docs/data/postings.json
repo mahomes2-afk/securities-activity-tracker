@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 08:31",
+ "updated_at": "2026-12-21 09:35",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19777,6 +19777,21 @@
    "source": "링커리어",
    "first_seen": "2026-12-11",
    "cert": true,
+   "pb": false
+  },
+  {
+   "id": "372164",
+   "title": "[키움증권] 대학생 앰버서더 1기 모집",
+   "org": "키움증권(주)",
+   "firm": "키움증권",
+   "category": "증권사 대외활동",
+   "type": "대외활동",
+   "start": "2026-12-21",
+   "close": "2027-01-10",
+   "url": "https://linkareer.com/activity/372164",
+   "source": "링커리어",
+   "first_seen": "2026-12-21",
+   "cert": null,
    "pb": false
   },
   {
