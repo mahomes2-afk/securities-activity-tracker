@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 20:28",
+ "updated_at": "2026-12-23 07:31",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19810,6 +19810,21 @@
    "pb": false
   },
   {
+   "id": "373003",
+   "title": "[신한투자증권] 대학생 체험형 인턴사원 공개채용_AI솔루션부",
+   "org": "신한투자증권",
+   "firm": "신한투자증권",
+   "category": "증권사 인턴",
+   "type": "채용",
+   "start": "2026-12-22",
+   "close": "2027-01-04",
+   "url": "https://linkareer.com/activity/373003",
+   "source": "링커리어",
+   "first_seen": "2026-12-23",
+   "cert": null,
+   "pb": false
+  },
+  {
    "id": "371080",
    "title": "제46기 신한은행 대학생 홍보대사 모집",
    "org": "(주)신한은행",
@@ -19821,6 +19836,21 @@
    "url": "https://linkareer.com/activity/371080",
    "source": "링커리어",
    "first_seen": "2026-12-16",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "372426",
+   "title": "[D- 18][시사경제 연합동아리] The First에서 37기 신입 회원을 모집합니다!",
+   "org": "더퍼스트",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-12-23",
+   "close": "2027-01-10",
+   "url": "https://linkareer.com/activity/372426",
+   "source": "링커리어",
+   "first_seen": "2026-12-23",
    "cert": null,
    "pb": false
   },
