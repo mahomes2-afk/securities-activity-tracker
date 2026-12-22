@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 12:36",
+ "updated_at": "2026-12-22 13:37",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19732,6 +19732,21 @@
    "source": "링커리어",
    "first_seen": "2026-12-17",
    "cert": null,
+   "pb": false
+  },
+  {
+   "id": "372823",
+   "title": "[삼성생명] 2027 WINTER 스페셜 금융아카데미 참가자 모집",
+   "org": "삼성생명",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2026-12-22",
+   "close": "2026-12-30",
+   "url": "https://linkareer.com/activity/372823",
+   "source": "링커리어",
+   "first_seen": "2026-12-22",
+   "cert": false,
    "pb": false
   },
   {
