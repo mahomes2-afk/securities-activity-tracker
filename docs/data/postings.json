@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 17:41",
+ "updated_at": "2026-12-22 18:36",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19791,6 +19791,21 @@
    "url": "https://linkareer.com/activity/370545",
    "source": "링커리어",
    "first_seen": "2026-12-11",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "372970",
+   "title": "[미쓰이스미토모해상] 체험형 인턴사원 채용",
+   "org": "미쓰이스미토모해상화재보험",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-22",
+   "close": "2027-01-03",
+   "url": "https://linkareer.com/activity/372970",
+   "source": "링커리어",
+   "first_seen": "2026-12-22",
    "cert": null,
    "pb": false
   },
