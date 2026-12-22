@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 13:37",
+ "updated_at": "2026-12-22 14:36",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19867,6 +19867,21 @@
    "source": "링커리어",
    "first_seen": "2026-12-17",
    "cert": true,
+   "pb": false
+  },
+  {
+   "id": "372857",
+   "title": "[한국증권금융 꿈나눔재단] 희망 Dream Next 2027 음악영재 선발 오디션 (SEED 2기 장학생 모집)",
+   "org": "한국증권금융 꿈나눔재단",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "공모전",
+   "start": "2026-12-22",
+   "close": "2027-01-14",
+   "url": "https://linkareer.com/activity/372857",
+   "source": "링커리어",
+   "first_seen": "2026-12-22",
+   "cert": null,
    "pb": false
   },
   {
