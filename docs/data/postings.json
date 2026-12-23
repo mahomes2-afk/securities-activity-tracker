@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 14:36",
+ "updated_at": "2026-12-23 15:37",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19866,6 +19866,21 @@
    "url": "https://linkareer.com/activity/371080",
    "source": "링커리어",
    "first_seen": "2026-12-16",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "373165",
+   "title": "[메리츠증권] 리서치센터 RA(Research Assistant) 채용",
+   "org": "메리츠증권",
+   "firm": "메리츠증권",
+   "category": "증권사 채용",
+   "type": "채용",
+   "start": "2026-12-23",
+   "close": "2027-01-08",
+   "url": "https://linkareer.com/activity/373165",
+   "source": "링커리어",
+   "first_seen": "2026-12-23",
    "cert": null,
    "pb": false
   },
