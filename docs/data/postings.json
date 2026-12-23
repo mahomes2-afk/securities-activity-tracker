@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 09:24",
+ "updated_at": "2026-12-23 10:49",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19821,6 +19821,21 @@
    "url": "https://linkareer.com/activity/372970",
    "source": "링커리어",
    "first_seen": "2026-12-22",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "373045",
+   "title": "[에프앤자산평가] 평가사업본부(주식파생실) 인턴사원 채용",
+   "org": "에프앤자산평가",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-22",
+   "close": "2027-01-03",
+   "url": "https://linkareer.com/activity/373045",
+   "source": "링커리어",
+   "first_seen": "2026-12-23",
    "cert": null,
    "pb": false
   },
