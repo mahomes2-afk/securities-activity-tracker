@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 08:27",
+ "updated_at": "2026-12-23 09:24",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19656,6 +19656,21 @@
    "url": "https://linkareer.com/activity/371238",
    "source": "링커리어",
    "first_seen": "2026-12-15",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "373035",
+   "title": "[현대차증권] 마케팅팀 콘텐츠 제작 아르바이트 채용",
+   "org": "현대차증권",
+   "firm": "현대차증권",
+   "category": "증권사 채용",
+   "type": "채용",
+   "start": "2026-12-21",
+   "close": "2026-12-29",
+   "url": "https://linkareer.com/activity/373035",
+   "source": "링커리어",
+   "first_seen": "2026-12-23",
    "cert": null,
    "pb": false
   },
