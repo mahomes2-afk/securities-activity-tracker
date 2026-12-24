@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 14:37",
+ "updated_at": "2026-12-24 15:39",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19956,6 +19956,21 @@
    "url": "https://linkareer.com/activity/372496",
    "source": "링커리어",
    "first_seen": "2026-12-21",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "373500",
+   "title": "[메리츠증권] 트레이딩본부 채용(신입/경력)",
+   "org": "메리츠증권",
+   "firm": "메리츠증권",
+   "category": "증권사 채용",
+   "type": "채용",
+   "start": "2026-12-24",
+   "close": "2027-01-13",
+   "url": "https://linkareer.com/activity/373500",
+   "source": "링커리어",
+   "first_seen": "2026-12-24",
    "cert": null,
    "pb": false
   },
