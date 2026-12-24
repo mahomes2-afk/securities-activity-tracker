@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 20:31",
+ "updated_at": "2026-12-25 07:30",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19896,6 +19896,21 @@
    "url": "https://linkareer.com/activity/373165",
    "source": "링커리어",
    "first_seen": "2026-12-23",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "373638",
+   "title": "[한국주택금융공사] 2027년도 상반기 체험형 인턴 채용",
+   "org": "한국주택금융공사",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-24",
+   "close": "2027-01-08",
+   "url": "https://linkareer.com/activity/373638",
+   "source": "링커리어",
+   "first_seen": "2026-12-25",
    "cert": null,
    "pb": false
   },
