@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 13:39",
+ "updated_at": "2026-12-24 14:37",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19866,6 +19866,21 @@
    "url": "https://linkareer.com/activity/371080",
    "source": "링커리어",
    "first_seen": "2026-12-16",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "373477",
+   "title": "2027 수능 응시자 대상 1일 금융특강 Staff 모집",
+   "org": "(주)이티원경제교육센터",
+   "firm": null,
+   "category": "금융 대외활동",
+   "type": "대외활동",
+   "start": "2026-12-24",
+   "close": "2027-01-08",
+   "url": "https://linkareer.com/activity/373477",
+   "source": "링커리어",
+   "first_seen": "2026-12-24",
    "cert": null,
    "pb": false
   },
