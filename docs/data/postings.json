@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 17:17",
+ "updated_at": "2026-12-28 18:45",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19780,21 +19780,6 @@
    "pb": false
   },
   {
-   "id": "353345",
-   "title": "금융·경제를 정말 처음부터 배우는 대학생 연합 동아리 '경린이클럽' 부원 모집",
-   "org": "경린이클럽",
-   "firm": null,
-   "category": "연합학회",
-   "type": "동아리",
-   "start": "2026-11-30",
-   "close": "2026-12-31",
-   "url": "https://linkareer.com/activity/353345",
-   "source": "링커리어",
-   "first_seen": "2026-12-11",
-   "cert": null,
-   "pb": false
-  },
-  {
    "id": "370545",
    "title": "NH농협은행 대학생 봉사단 N돌핀 15기 모집",
    "org": "농협은행 주식회사",
@@ -19911,6 +19896,21 @@
    "url": "https://linkareer.com/activity/373638",
    "source": "링커리어",
    "first_seen": "2026-12-25",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "373733",
+   "title": "[D- 14][시사경제 연합동아리]  The First 에서 37기 신입 회원을 모집합니다!",
+   "org": "더퍼스트",
+   "firm": null,
+   "category": "연합학회",
+   "type": "동아리",
+   "start": "2026-12-23",
+   "close": "2027-01-10",
+   "url": "https://linkareer.com/activity/373733",
+   "source": "링커리어",
+   "first_seen": "2026-12-28",
    "cert": null,
    "pb": false
   },
