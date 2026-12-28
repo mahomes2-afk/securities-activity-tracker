@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 20:34",
+ "updated_at": "2026-12-29 07:31",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19956,6 +19956,21 @@
    "url": "https://linkareer.com/activity/372164",
    "source": "링커리어",
    "first_seen": "2026-12-21",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "374066",
+   "title": "[한국농촌경제연구원] 2026년 제13차 청년인턴 채용 공고",
+   "org": "한국농촌경제연구원",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-28",
+   "close": "2027-01-11",
+   "url": "https://linkareer.com/activity/374066",
+   "source": "링커리어",
+   "first_seen": "2026-12-29",
    "cert": null,
    "pb": false
   },
