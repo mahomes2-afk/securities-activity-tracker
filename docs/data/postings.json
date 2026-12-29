@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 17:02",
+ "updated_at": "2026-12-29 18:39",
  "firm_career_urls": {
   "NH투자증권": "https://nhqv.recruiter.co.kr/career/home",
   "KB증권": "https://kbsec.recruiter.co.kr/career/home",
@@ -19956,6 +19956,21 @@
    "url": "https://linkareer.com/activity/372164",
    "source": "링커리어",
    "first_seen": "2026-12-21",
+   "cert": null,
+   "pb": false
+  },
+  {
+   "id": "374336",
+   "title": "[하나자산운용] 펀드오퍼레이션(운용지원) 채용 (인턴, 육아휴직 대체)",
+   "org": "하나자산운용",
+   "firm": null,
+   "category": "금융 인턴",
+   "type": "채용",
+   "start": "2026-12-28",
+   "close": "2027-01-10",
+   "url": "https://linkareer.com/activity/374336",
+   "source": "링커리어",
+   "first_seen": "2026-12-29",
    "cert": null,
    "pb": false
   },
